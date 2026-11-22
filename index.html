@@ -411,7 +411,7 @@ document.addEventListener("touchend", e => {
 // このページが iframe で読み込み、ビューア側のヘッダーを隠して、
 // 代わりにこのページのヘッダー（視点リストボックス付き）を表示する。
 const VIEWS = ["SJ", "NC", "TC", "ST"];
-const DEFAULT_VIEW = "SJ";
+const DEFAULT_VIEW = "ST";
 const STORAGE_KEY = "yamanoha-view";
 
 const viewer    = document.getElementById("viewer");
@@ -430,7 +430,7 @@ function saveView(v) {
   try { localStorage.setItem(STORAGE_KEY, v); } catch (e) { /* 保存できなくても動作に支障なし */ }
 }
 
-// 表示する視点: URL の ?v= → 前回の選択 → 既定値（東京北部）
+// 表示する視点: URL の ?v= → 前回の選択 → 既定値（東京スカイツリー）
 function initialView() {
   const fromUrl = new URLSearchParams(location.search).get("v");
   if (fromUrl && VIEWS.includes(fromUrl.toUpperCase())) return fromUrl.toUpperCase();
