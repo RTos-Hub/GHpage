@@ -12,9 +12,57 @@
   <!-- 検索エンジン向け基本設定 -->
   <title>東京北部から見える山並みシミュレーター | 地形データ再現</title>
   <meta name="description" content="東京北部から見える富士山や奥多摩などの山並みを地形データから再現したWebツール。視覚的に山の名前や配置を確認できます。">
+  <!-- canonical・構造化データ（JSON-LD）: SEO 対策のため追記（ビューアの動作には影響しない） -->
+  <link rel="canonical" href="https://rtos-hub.github.io/GHpage/SJ/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "東京北部から見える山並みシミュレーター",
+    "url": "https://rtos-hub.github.io/GHpage/SJ/",
+    "description": "東京北部から見える富士山や奥多摩などの山並みを地形データから再現したWebツール。視覚的に山の名前や配置を確認できます。",
+    "image": "https://rtos-hub.github.io/GHpage/SJ/ogp.png",
+    "inLanguage": "ja",
+    "applicationCategory": "TravelApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "JavaScript が有効なブラウザ",
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "JPY"
+    },
+    "about": {
+      "@type": "Place",
+      "name": "東京北部の地上",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 35.744,
+        "longitude": 139.607,
+        "elevation": 45
+      }
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "山の端",
+      "url": "https://rtos-hub.github.io/GHpage/"
+    }
+  }
+  </script>
   <meta name="keywords" content="東京北部,山,稜線,地形データ">
 
   <meta name="google-site-verification" content="5EFQY2j4xA6YwSnMCd0jZUmXuqOqqt65Y9Ba-PZkMbk" />
+
+  <!-- OGP (Open Graph Protocol) -->
+  <meta property="og:title" content="東京北部からの山並みシミュレーター">
+  <meta property="og:description" content="東京北部から見える稜線を地形データから再現。スマホ対応。タップで山名、両端タップで山移動、ピンチで倍率変更、ドラッグで方位変更。">
+  <meta property="og:image" content="https://rtos-hub.github.io/GHpage/SJ/ogp.png">
+  <meta property="og:url" content="https://rtos-hub.github.io/GHpage/SJ/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
 
   <style>
     /* ── リセット・基礎 ─────────────────────── */
