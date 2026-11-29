@@ -1162,9 +1162,12 @@ function drawPreserveCenter() {
 
 // ピンチズーム・ホイール・スライダー操作は短時間に何度も発火するため、
 // draw() の呼び出しを1フレームに1回へ間引く（描画内容自体は一切変えない）
+// 最初の描画が終わるまでは何もしない（「描画処理中」が画面に出る前に、
+// リサイズやスライダー操作で重い描画が始まるのを防ぐ。値は最初の描画に反映される）
+let gFirstDrawDone = false;
 let gDrawScheduled = false;
 function scheduleDrawPreserveCenter() {
-  if (gDrawScheduled) return;
+  if (!gFirstDrawDone || gDrawScheduled) return;
   gDrawScheduled = true;
   requestAnimationFrame(() => {
     gDrawScheduled = false;
@@ -1294,9 +1297,15 @@ function setupControls() {
     if (e.target === creditOverlay) creditOverlay.classList.remove("visible");
   });
 
-  window.addEventListener("resize", () => { updateCanvasHeight(); scheduleDrawPreserveCenter(); });
+  // 最初の描画の前は高さも変えない（読み込み中表示の位置がずれるため。高さは init() で決める）
+  const onResize = () => {
+    if (!gFirstDrawDone) return;
+    updateCanvasHeight();
+    scheduleDrawPreserveCenter();
+  };
+  window.addEventListener("resize", onResize);
   if (window.visualViewport) {
-    window.visualViewport.addEventListener("resize", () => { updateCanvasHeight(); scheduleDrawPreserveCenter(); });
+    window.visualViewport.addEventListener("resize", onResize);
   }
 }
 
@@ -1534,24 +1543,44 @@ function setupClickSelect() {
 // ═══════════════════════════════════════════════
 // 起動
 // ═══════════════════════════════════════════════
+
+// 現在の内容が画面に出るまで待つ。
+// 1回目の requestAnimationFrame は画面更新の直前に呼ばれるので、2回待つ。
+// 裏のタブでは requestAnimationFrame が止まるため、タイマーでも進める
+function waitForPaint() {
+  return new Promise(resolve => {
+    requestAnimationFrame(() => requestAnimationFrame(resolve));
+    setTimeout(resolve, 500);
+  });
+}
+
 async function init() {
   try {
     const res  = await fetch(DATA_FILE + "?v=" + Date.now(), { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     gData = await res.json();
 
-    document.getElementById("loading").style.display = "none";
-
     setupControls();
     setupPinchZoom();
     setupWheelZoom();
     setupDragScroll();
     await loadKantoMountains();
+
+    // draw() の実行中はブラウザが画面を更新できないので、
+    // 「描画処理中」が画面に出てから描画を始め、描き終えたら表示を消す。
+    // 山の選択も draw() を呼ぶため、その設定は待った後に行う
+    document.querySelector("#loading .msg").textContent  = "描画処理中...";
+    document.querySelector("#loading .note").textContent = "端末によっては数秒かかる場合があります";
+    await waitForPaint();
+
     setupMountainSelect();
     setupNavButtons();
     setupClickSelect();
     updateCanvasHeight();
     draw();
+    gFirstDrawDone = true;
+    document.getElementById("loading").style.display = "none";
+
     if (SHOW_USAGE_HINT_ON_START) {
       // 起動から USAGE_HINT_DELAY_MS 経っていなければ残りの時間だけ待つ。待つ間にボタンで開いていたら出さない
       setTimeout(showUsageHintWhenReady,

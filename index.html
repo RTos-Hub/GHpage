@@ -281,7 +281,7 @@
       border: none;
       display: block;
       background: rgb(30, 60, 100);
-      /* 読み込み中は各ビューアのヘッダーがちらつかないよう隠す */
+      /* 各ビューアのヘッダーがちらつかないよう、ヘッダーを隠し終えるまで表示しない */
       visibility: hidden;
     }
     #viewer.ready { visibility: visible; }
@@ -419,6 +419,9 @@ const select    = document.getElementById("view-select");
 const subtitle  = document.getElementById("subtitle");
 const usageBtn  = document.getElementById("usage-btn");
 let   loadCount = 0;
+let   prevDoc     = null;   // 切り替え前のビューアのページ
+let   preparedDoc = null;   // 準備（prepareViewer）が済んだビューアのページ
+let   watchTimer  = 0;
 // ユーザーがリストボックスで視点を切り替えたか。
 // 初回表示ではページタイトルを上書きしない（検索エンジンにルートのタイトルを見せるため）
 let   userSwitched = false;
@@ -449,6 +452,8 @@ function showView(v) {
   history.replaceState(null, "", url);
 
   viewer.classList.remove("ready");
+  prevDoc = getViewerDoc();
+  watchViewer();
   const src = `./${v}/index.html`;
   // iframe.src の書き換えはブラウザの「戻る」履歴を増やすので、2回目以降は replace を使う
   if (viewer.contentWindow && viewer.getAttribute("src")) {
@@ -458,11 +463,28 @@ function showView(v) {
   }
 }
 
-// ビューアの読み込み完了: ヘッダーを隠し、レイアウトを計算し直させる
-viewer.addEventListener("load", () => {
-  loadCount++;
-  let doc;
-  try { doc = viewer.contentDocument; } catch (e) { doc = null; }
+function getViewerDoc() {
+  try { return viewer.contentDocument; } catch (e) { return null; }
+}
+
+// ビューアの HTML の準備ができたら、すぐにヘッダーを隠して表示する。
+// load は地図画像などの受信も待つため、それまで隠しておくと
+// ビューアの「データ読み込み中」「描画処理中」の表示が見えない
+function watchViewer() {
+  clearTimeout(watchTimer);
+  const doc = getViewerDoc();
+  // 切り替え前のページと、最初の空のページ（about:blank）は対象にしない
+  if (doc && doc !== prevDoc && doc.readyState !== "loading" && doc.getElementById("header")) {
+    prepareViewer(doc);
+    return;
+  }
+  watchTimer = setTimeout(watchViewer, 10);
+}
+
+// ヘッダーを隠してレイアウトを計算し直させ、ビューアを表示する（1ページにつき1回）
+function prepareViewer(doc) {
+  if (doc && doc === preparedDoc) return;
+  preparedDoc = doc;
 
   if (doc && doc.head) {
     const style = doc.createElement("style");
@@ -470,7 +492,7 @@ viewer.addEventListener("load", () => {
       "#header { display: none !important; }" +
       // 横向きガイドは最初に開いた視点でだけ表示する
       // 起動時の使い方ガイドも同様（「使い方」ボタンからは開ける）
-      (loadCount > 1 ? "#landscape-hint, #usage-hint { display: none !important; }" : "");
+      (loadCount > 0 ? "#landscape-hint, #usage-hint { display: none !important; }" : "");
     doc.head.appendChild(style);
 
     // ビューアのサブタイトル（座標・標高）とページタイトルを取り込む。
@@ -488,10 +510,23 @@ viewer.addEventListener("load", () => {
 
     // ビューアはヘッダーの高さを差し引いてキャンバスの高さを決めているため、
     // ヘッダーを隠したことを resize イベントで知らせる
+    // （最初の描画の前なら、ビューアは最初の描画のときに高さを決める）
     viewer.contentWindow.dispatchEvent(new Event("resize"));
   }
 
   viewer.classList.add("ready");
+}
+
+// 読み込み完了。準備は通常 watchViewer() で済んでいるが、
+// 間に合わなかった場合や読み込みエラーのページの場合はここで表示する
+viewer.addEventListener("load", () => {
+  const doc = getViewerDoc();
+  // 切り替えた直後に、切り替え前のページの load が届いた場合は、次のページを待つ
+  if (!doc || doc !== prevDoc) {
+    clearTimeout(watchTimer);
+    prepareViewer(doc);
+  }
+  loadCount++;
 });
 
 select.addEventListener("change", () => {
