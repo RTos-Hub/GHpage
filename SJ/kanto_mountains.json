@@ -13,7 +13,9 @@
     "dist_max_km": 160.0,
     "elev_min_m": 590.0,
     "horizon_threshold": 0.9,
-    "same_peak_radius_km": 5.0
+    "same_peak_radius_km": 5.0,
+    "skyline_dist_tol_km": 1.0,
+    "skyline_angle_tol_deg": 0.01
   },
   "mountains": [
     {
@@ -60,15 +62,6 @@
       "azimuth": 226.73,
       "distance_km": 47.2,
       "angle_deg": 1.0859
-    },
-    {
-      "name": "三峰山",
-      "lat": 35.464693,
-      "lon": 139.244759,
-      "elev": 935,
-      "azimuth": 226.76,
-      "distance_km": 45.1,
-      "angle_deg": 0.9519
     },
     {
       "name": "二ノ塔",
@@ -584,15 +577,6 @@
       "angle_deg": 0.9682
     },
     {
-      "name": "釈迦ヶ岳",
-      "lat": 35.562919,
-      "lon": 138.720951,
-      "elev": 1641,
-      "azimuth": 256.21,
-      "distance_km": 82.7,
-      "angle_deg": 0.7812
-    },
-    {
       "name": "大沢山",
       "lat": 35.585505,
       "lon": 138.784988,
@@ -717,6 +701,15 @@
       "azimuth": 261.85,
       "distance_km": 55.6,
       "angle_deg": 1.0417
+    },
+    {
+      "name": "北峰",
+      "lat": 35.674987,
+      "lon": 138.992493,
+      "elev": 1202,
+      "azimuth": 262.36,
+      "distance_km": 56.1,
+      "angle_deg": 0.9602
     },
     {
       "name": "ハマイバ丸",
@@ -1799,15 +1792,6 @@
       "angle_deg": 0.2921
     },
     {
-      "name": "米無山",
-      "lat": 36.60418,
-      "lon": 138.527545,
-      "elev": 1871,
-      "azimuth": 314.83,
-      "distance_km": 136.2,
-      "angle_deg": 0.235
-    },
-    {
       "name": "本白根山",
       "lat": 36.62295,
       "lon": 138.531715,
@@ -1916,15 +1900,6 @@
       "angle_deg": 0.3312
     },
     {
-      "name": "天目山",
-      "lat": 36.46513,
-      "lon": 138.869133,
-      "elev": 1303,
-      "azimuth": 320.53,
-      "distance_km": 104.0,
-      "angle_deg": 0.2852
-    },
-    {
       "name": "三ッ峰山",
       "lat": 36.461658,
       "lon": 138.882304,
@@ -2013,15 +1988,6 @@
       "azimuth": 322.66,
       "distance_km": 103.1,
       "angle_deg": 0.2964
-    },
-    {
-      "name": "中尾根の頭",
-      "lat": 36.723318,
-      "lon": 138.675406,
-      "elev": 1944,
-      "azimuth": 322.67,
-      "distance_km": 137.2,
-      "angle_deg": 0.2556
     },
     {
       "name": "大倉山",
