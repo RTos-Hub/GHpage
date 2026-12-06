@@ -13,7 +13,9 @@
     "dist_max_km": 160.0,
     "elev_min_m": 590.0,
     "horizon_threshold": 0.9,
-    "same_peak_radius_km": 5.0
+    "same_peak_radius_km": 5.0,
+    "skyline_dist_tol_km": 1.0,
+    "skyline_angle_tol_deg": 0.01
   },
   "mountains": [
     {
@@ -440,15 +442,6 @@
       "angle_deg": 0.609
     },
     {
-      "name": "大ガレの頭",
-      "lat": 35.420452,
-      "lon": 138.530155,
-      "elev": 1904,
-      "azimuth": 251.34,
-      "distance_km": 107.5,
-      "angle_deg": 0.5289
-    },
-    {
       "name": "雨ヶ岳",
       "lat": 35.433947,
       "lon": 138.558789,
@@ -564,15 +557,6 @@
       "azimuth": 256.26,
       "distance_km": 84.2,
       "angle_deg": 0.807
-    },
-    {
-      "name": "大幡山",
-      "lat": 35.563844,
-      "lon": 138.799994,
-      "elev": 1531,
-      "azimuth": 256.36,
-      "distance_km": 79.5,
-      "angle_deg": 0.7049
     },
     {
       "name": "御坂山",
@@ -2094,6 +2078,15 @@
       "azimuth": 319.01,
       "distance_km": 109.4,
       "angle_deg": 0.2666
+    },
+    {
+      "name": "大高山",
+      "lat": 36.71474,
+      "lon": 138.595618,
+      "elev": 2080,
+      "azimuth": 319.16,
+      "distance_km": 144.3,
+      "angle_deg": 0.2128
     },
     {
       "name": "裏岩菅山",
