@@ -10,11 +10,21 @@
       220.0,
       340.0
     ],
-    "dist_max_km": 135.0,
+    "dist_max_km": 160.0,
     "elev_min_m": 590.0,
-    "horizon_threshold": 0.9
+    "horizon_threshold": 0.9,
+    "same_peak_radius_km": 5.0
   },
   "mountains": [
+    {
+      "name": "駒ヶ岳",
+      "lat": 35.224967,
+      "lon": 139.024821,
+      "elev": 1356,
+      "azimuth": 222.71,
+      "distance_km": 78.1,
+      "angle_deg": 0.6548
+    },
     {
       "name": "神山",
       "lat": 35.233478,
@@ -358,6 +368,15 @@
       "angle_deg": 0.8606
     },
     {
+      "name": "二十六夜山",
+      "lat": 35.565836,
+      "lon": 139.044102,
+      "elev": 972,
+      "azimuth": 248.99,
+      "distance_km": 54.6,
+      "angle_deg": 0.7561
+    },
+    {
       "name": "倉見山",
       "lat": 35.507955,
       "lon": 138.855716,
@@ -493,6 +512,24 @@
       "angle_deg": 0.7885
     },
     {
+      "name": "破風山",
+      "lat": 35.547855,
+      "lon": 138.738823,
+      "elev": 1674,
+      "azimuth": 254.8,
+      "distance_km": 81.6,
+      "angle_deg": 0.8242
+    },
+    {
+      "name": "黒岳",
+      "lat": 35.55205,
+      "lon": 138.749422,
+      "elev": 1793,
+      "azimuth": 254.93,
+      "distance_km": 80.5,
+      "angle_deg": 0.9279
+    },
+    {
       "name": "堂所山",
       "lat": 35.652425,
       "lon": 139.194059,
@@ -556,6 +593,24 @@
       "angle_deg": 0.7812
     },
     {
+      "name": "大沢山",
+      "lat": 35.585505,
+      "lon": 138.784988,
+      "elev": 1460,
+      "azimuth": 256.96,
+      "distance_km": 76.5,
+      "angle_deg": 0.7601
+    },
+    {
+      "name": "赤石岳",
+      "lat": 35.46122,
+      "lon": 138.157353,
+      "elev": 3120,
+      "azimuth": 257.0,
+      "distance_km": 135.0,
+      "angle_deg": 0.7759
+    },
+    {
       "name": "扇山",
       "lat": 35.637329,
       "lon": 139.013652,
@@ -592,7 +647,7 @@
       "angle_deg": 1.1176
     },
     {
-      "name": "三国峠",
+      "name": "三国山",
       "lat": 35.671946,
       "lon": 139.130975,
       "elev": 960,
@@ -626,6 +681,15 @@
       "azimuth": 260.47,
       "distance_km": 52.2,
       "angle_deg": 1.037
+    },
+    {
+      "name": "熊倉山",
+      "lat": 35.677734,
+      "lon": 139.124284,
+      "elev": 966,
+      "azimuth": 260.62,
+      "distance_km": 44.3,
+      "angle_deg": 1.0166
     },
     {
       "name": "権現山",
@@ -970,7 +1034,7 @@
       "angle_deg": 1.4272
     },
     {
-      "name": "大洞山",
+      "name": "飛龍山",
       "lat": 35.839798,
       "lon": 138.892209,
       "elev": 2077,
@@ -1303,7 +1367,7 @@
       "angle_deg": 1.4729
     },
     {
-      "name": "立橋",
+      "name": "大栗山",
       "lat": 35.883829,
       "lon": 139.044448,
       "elev": 1591,
@@ -1409,6 +1473,15 @@
       "azimuth": 289.81,
       "distance_km": 47.1,
       "angle_deg": 1.235
+    },
+    {
+      "name": "熊倉山",
+      "lat": 35.924709,
+      "lon": 138.991228,
+      "elev": 1426,
+      "azimuth": 290.03,
+      "distance_km": 59.1,
+      "angle_deg": 1.1057
     },
     {
       "name": "矢岳",
@@ -1600,6 +1673,15 @@
       "angle_deg": 0.8739
     },
     {
+      "name": "飯盛山(龍ヶ谷富士)",
+      "lat": 35.956311,
+      "lon": 139.212735,
+      "elev": 795,
+      "azimuth": 303.64,
+      "distance_km": 42.7,
+      "angle_deg": 0.8375
+    },
+    {
       "name": "丸山",
       "lat": 35.988614,
       "lon": 139.159629,
@@ -1616,6 +1698,15 @@
       "azimuth": 306.08,
       "distance_km": 48.0,
       "angle_deg": 0.8001
+    },
+    {
+      "name": "剣ヶ峰",
+      "lat": 35.998933,
+      "lon": 139.186216,
+      "elev": 876,
+      "azimuth": 306.82,
+      "distance_km": 47.4,
+      "angle_deg": 0.8178
     },
     {
       "name": "堂平山",
@@ -1699,6 +1790,87 @@
       "angle_deg": 0.408
     },
     {
+      "name": "御飯岳",
+      "lat": 36.628764,
+      "lon": 138.458534,
+      "elev": 2160,
+      "azimuth": 313.89,
+      "distance_km": 142.5,
+      "angle_deg": 0.2921
+    },
+    {
+      "name": "米無山",
+      "lat": 36.60418,
+      "lon": 138.527545,
+      "elev": 1871,
+      "azimuth": 314.83,
+      "distance_km": 136.2,
+      "angle_deg": 0.235
+    },
+    {
+      "name": "本白根山",
+      "lat": 36.62295,
+      "lon": 138.531715,
+      "elev": 2171,
+      "azimuth": 315.57,
+      "distance_km": 137.4,
+      "angle_deg": 0.3487
+    },
+    {
+      "name": "逢ノ峰",
+      "lat": 36.634204,
+      "lon": 138.535661,
+      "elev": 2110,
+      "azimuth": 316.04,
+      "distance_km": 138.0,
+      "angle_deg": 0.3169
+    },
+    {
+      "name": "草津白根山",
+      "lat": 36.643947,
+      "lon": 138.527736,
+      "elev": 2160,
+      "azimuth": 316.14,
+      "distance_km": 139.3,
+      "angle_deg": 0.3247
+    },
+    {
+      "name": "横手山",
+      "lat": 36.668742,
+      "lon": 138.526116,
+      "elev": 2307,
+      "azimuth": 316.88,
+      "distance_km": 141.3,
+      "angle_deg": 0.3633
+    },
+    {
+      "name": "赤石山",
+      "lat": 36.703774,
+      "lon": 138.543403,
+      "elev": 2109,
+      "azimuth": 318.4,
+      "distance_km": 143.1,
+      "angle_deg": 0.2656
+    },
+    {
+      "name": "寺小屋峰",
+      "lat": 36.724667,
+      "lon": 138.53261,
+      "elev": 2125,
+      "azimuth": 318.74,
+      "distance_km": 145.5,
+      "angle_deg": 0.2493
+    },
+    {
+      "name": "湯ノ沢の頭",
+      "lat": 36.706065,
+      "lon": 138.557182,
+      "elev": 1991,
+      "azimuth": 318.84,
+      "distance_km": 142.5,
+      "angle_deg": 0.2243
+    },
+    {
       "name": "李が嶽",
       "lat": 36.459807,
       "lon": 138.835755,
@@ -1708,6 +1880,24 @@
       "angle_deg": 0.2637
     },
     {
+      "name": "ダン沢ノ頭",
+      "lat": 36.707388,
+      "lon": 138.573943,
+      "elev": 2040,
+      "azimuth": 319.33,
+      "distance_km": 141.6,
+      "angle_deg": 0.2527
+    },
+    {
+      "name": "岩菅山",
+      "lat": 36.742057,
+      "lon": 138.559543,
+      "elev": 2295,
+      "azimuth": 319.95,
+      "distance_km": 145.4,
+      "angle_deg": 0.3177
+    },
+    {
       "name": "榛名山・掃部ヶ岳",
       "lat": 36.477412,
       "lon": 138.85088,
@@ -1715,6 +1905,24 @@
       "azimuth": 320.32,
       "distance_km": 106.1,
       "angle_deg": 0.3422
+    },
+    {
+      "name": "裏岩菅山",
+      "lat": 36.752852,
+      "lon": 138.567736,
+      "elev": 2341,
+      "azimuth": 320.48,
+      "distance_km": 145.8,
+      "angle_deg": 0.3312
+    },
+    {
+      "name": "天目山",
+      "lat": 36.46513,
+      "lon": 138.869133,
+      "elev": 1303,
+      "azimuth": 320.53,
+      "distance_km": 104.0,
+      "angle_deg": 0.2852
     },
     {
       "name": "三ッ峰山",
@@ -1735,6 +1943,15 @@
       "angle_deg": 0.2881
     },
     {
+      "name": "烏帽子岳",
+      "lat": 36.767385,
+      "lon": 138.593804,
+      "elev": 2231,
+      "azimuth": 321.59,
+      "distance_km": 145.6,
+      "angle_deg": 0.2903
+    },
+    {
       "name": "烏帽子ヶ岳",
       "lat": 36.487501,
       "lon": 138.874864,
@@ -1744,6 +1961,15 @@
       "angle_deg": 0.3011
     },
     {
+      "name": "八間山",
+      "lat": 36.705495,
+      "lon": 138.666801,
+      "elev": 1934,
+      "azimuth": 321.9,
+      "distance_km": 136.1,
+      "angle_deg": 0.2621
+    },
+    {
       "name": "相馬山 そうまさん",
       "lat": 36.474488,
       "lon": 138.90079,
@@ -1751,6 +1977,15 @@
       "azimuth": 322.11,
       "distance_km": 103.0,
       "angle_deg": 0.3557
+    },
+    {
+      "name": "黒渋の頭",
+      "lat": 36.71228,
+      "lon": 138.675558,
+      "elev": 1895,
+      "azimuth": 322.35,
+      "distance_km": 136.2,
+      "angle_deg": 0.2445
     },
     {
       "name": "孫岳 まごだけ",
@@ -1780,6 +2015,114 @@
       "angle_deg": 0.2964
     },
     {
+      "name": "中尾根の頭",
+      "lat": 36.723318,
+      "lon": 138.675406,
+      "elev": 1944,
+      "azimuth": 322.67,
+      "distance_km": 137.2,
+      "angle_deg": 0.2556
+    },
+    {
+      "name": "大倉山",
+      "lat": 36.744472,
+      "lon": 138.659612,
+      "elev": 2054,
+      "azimuth": 322.8,
+      "distance_km": 139.9,
+      "angle_deg": 0.2747
+    },
+    {
+      "name": "堂岩山",
+      "lat": 36.731014,
+      "lon": 138.675428,
+      "elev": 2051,
+      "azimuth": 322.88,
+      "distance_km": 137.9,
+      "angle_deg": 0.2936
+    },
+    {
+      "name": "八十三山",
+      "lat": 36.738273,
+      "lon": 138.671137,
+      "elev": 2101,
+      "azimuth": 322.96,
+      "distance_km": 138.7,
+      "angle_deg": 0.3056
+    },
+    {
+      "name": "猟師の頭",
+      "lat": 36.734941,
+      "lon": 138.681835,
+      "elev": 2042,
+      "azimuth": 323.18,
+      "distance_km": 137.9,
+      "angle_deg": 0.2899
+    },
+    {
+      "name": "白砂山",
+      "lat": 36.738076,
+      "lon": 138.693486,
+      "elev": 2140,
+      "azimuth": 323.62,
+      "distance_km": 137.5,
+      "angle_deg": 0.3341
+    },
+    {
+      "name": "佐武流山",
+      "lat": 36.772287,
+      "lon": 138.670569,
+      "elev": 2192,
+      "azimuth": 323.88,
+      "distance_km": 141.8,
+      "angle_deg": 0.3121
+    },
+    {
+      "name": "上ノ間山",
+      "lat": 36.739017,
+      "lon": 138.713029,
+      "elev": 2034,
+      "azimuth": 324.23,
+      "distance_km": 136.6,
+      "angle_deg": 0.2994
+    },
+    {
+      "name": "忠次郎山",
+      "lat": 36.754544,
+      "lon": 138.720819,
+      "elev": 2084,
+      "azimuth": 324.89,
+      "distance_km": 137.6,
+      "angle_deg": 0.3106
+    },
+    {
+      "name": "上ノ倉山",
+      "lat": 36.761875,
+      "lon": 138.724027,
+      "elev": 2108,
+      "azimuth": 325.18,
+      "distance_km": 138.0,
+      "angle_deg": 0.3155
+    },
+    {
+      "name": "大黒山",
+      "lat": 36.772711,
+      "lon": 138.726612,
+      "elev": 2066,
+      "azimuth": 325.54,
+      "distance_km": 138.9,
+      "angle_deg": 0.2897
+    },
+    {
+      "name": "苗場山",
+      "lat": 36.845942,
+      "lon": 138.690323,
+      "elev": 2145,
+      "azimuth": 326.32,
+      "distance_km": 147.4,
+      "angle_deg": 0.2389
+    },
+    {
       "name": "稲包山",
       "lat": 36.74334,
       "lon": 138.789991,
@@ -1787,6 +2130,33 @@
       "azimuth": 326.74,
       "distance_km": 133.0,
       "angle_deg": 0.1479
+    },
+    {
+      "name": "神楽ヶ峰",
+      "lat": 36.852196,
+      "lon": 138.703976,
+      "elev": 2030,
+      "azimuth": 326.87,
+      "distance_km": 147.3,
+      "angle_deg": 0.195
+    },
+    {
+      "name": "筍山",
+      "lat": 36.789045,
+      "lon": 138.758243,
+      "elev": 1790,
+      "azimuth": 326.93,
+      "distance_km": 138.8,
+      "angle_deg": 0.1766
+    },
+    {
+      "name": "霧ノ塔",
+      "lat": 36.87107,
+      "lon": 138.698412,
+      "elev": 1994,
+      "azimuth": 327.15,
+      "distance_km": 149.3,
+      "angle_deg": 0.1628
     },
     {
       "name": "中之岳",
@@ -1816,6 +2186,60 @@
       "angle_deg": 0.1565
     },
     {
+      "name": "三角山",
+      "lat": 36.791524,
+      "lon": 138.828817,
+      "elev": 1685,
+      "azimuth": 329.21,
+      "distance_km": 135.7,
+      "angle_deg": 0.1613
+    },
+    {
+      "name": "大源太山",
+      "lat": 36.79429,
+      "lon": 138.833743,
+      "elev": 1764,
+      "azimuth": 329.44,
+      "distance_km": 135.7,
+      "angle_deg": 0.1945
+    },
+    {
+      "name": "平標山",
+      "lat": 36.817855,
+      "lon": 138.821892,
+      "elev": 1984,
+      "azimuth": 329.62,
+      "distance_km": 138.5,
+      "angle_deg": 0.2598
+    },
+    {
+      "name": "前仙ノ倉山",
+      "lat": 36.815789,
+      "lon": 138.836675,
+      "elev": 2021,
+      "azimuth": 330.04,
+      "distance_km": 137.6,
+      "angle_deg": 0.2837
+    },
+    {
+      "name": "仙ノ倉山",
+      "lat": 36.817469,
+      "lon": 138.839512,
+      "elev": 2026,
+      "azimuth": 330.17,
+      "distance_km": 137.6,
+      "angle_deg": 0.2856
+    },
+    {
+      "name": "エビス大黒ノ頭",
+      "lat": 36.812099,
+      "lon": 138.8513,
+      "elev": 1888,
+      "azimuth": 330.43,
+      "distance_km": 136.6,
+      "angle_deg": 0.238
+    },
+    {
       "name": "小出俣山",
       "lat": 36.797357,
       "lon": 138.889378,
@@ -1825,6 +2249,15 @@
       "angle_deg": 0.2085
     },
     {
+      "name": "万太郎山",
+      "lat": 36.824173,
+      "lon": 138.879216,
+      "elev": 1954,
+      "azimuth": 331.61,
+      "distance_km": 136.5,
+      "angle_deg": 0.2663
+    },
+    {
       "name": "川棚ノ頭",
       "lat": 36.816048,
       "lon": 138.903731,
@@ -1832,6 +2265,42 @@
       "azimuth": 332.24,
       "distance_km": 134.7,
       "angle_deg": 0.2382
+    },
+    {
+      "name": "茂倉岳",
+      "lat": 36.849148,
+      "lon": 138.916727,
+      "elev": 1978,
+      "azimuth": 333.39,
+      "distance_km": 137.4,
+      "angle_deg": 0.2676
+    },
+    {
+      "name": "谷川岳 トマノ耳",
+      "lat": 36.834395,
+      "lon": 138.930212,
+      "elev": 1963,
+      "azimuth": 333.53,
+      "distance_km": 135.4,
+      "angle_deg": 0.281
+    },
+    {
+      "name": "谷川岳 オキノ耳",
+      "lat": 36.837108,
+      "lon": 138.930179,
+      "elev": 1977,
+      "azimuth": 333.59,
+      "distance_km": 135.7,
+      "angle_deg": 0.2843
+    },
+    {
+      "name": "一ノ倉岳",
+      "lat": 36.847113,
+      "lon": 138.924367,
+      "elev": 1974,
+      "azimuth": 333.6,
+      "distance_km": 136.9,
+      "angle_deg": 0.271
     },
     {
       "name": "荒山",
@@ -1877,6 +2346,15 @@
       "azimuth": 336.91,
       "distance_km": 95.3,
       "angle_deg": 0.5491
+    },
+    {
+      "name": "駒ヶ岳",
+      "lat": 36.551555,
+      "lon": 139.194128,
+      "elev": 1685,
+      "azimuth": 337.61,
+      "distance_km": 97.0,
+      "angle_deg": 0.588
     },
     {
       "name": "黒檜山",
