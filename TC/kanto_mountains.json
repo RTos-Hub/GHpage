@@ -13,7 +13,9 @@
     "dist_max_km": 200.0,
     "elev_min_m": 590.0,
     "horizon_threshold": 0.9,
-    "same_peak_radius_km": 5.0
+    "same_peak_radius_km": 5.0,
+    "skyline_dist_tol_km": 1.0,
+    "skyline_angle_tol_deg": 0.01
   },
   "mountains": [
     {
@@ -611,6 +613,15 @@
       "angle_deg": 0.4219
     },
     {
+      "name": "大日影山",
+      "lat": 35.522193,
+      "lon": 138.138258,
+      "elev": 2573,
+      "azimuth": 262.93,
+      "distance_km": 142.0,
+      "angle_deg": 0.3856
+    },
+    {
       "name": "徳右衛門岳",
       "lat": 35.539423,
       "lon": 138.226446,
@@ -726,15 +737,6 @@
       "azimuth": 265.3,
       "distance_km": 76.4,
       "angle_deg": 0.7353
-    },
-    {
-      "name": "大籠岳",
-      "lat": 35.593051,
-      "lon": 138.243387,
-      "elev": 2767,
-      "azimuth": 265.75,
-      "distance_km": 131.6,
-      "angle_deg": 0.5849
     },
     {
       "name": "大谷ヶ丸",
@@ -1952,15 +1954,6 @@
       "angle_deg": 0.0894
     },
     {
-      "name": "李が嶽",
-      "lat": 36.459807,
-      "lon": 138.835755,
-      "elev": 1292,
-      "azimuth": 318.19,
-      "distance_km": 115.1,
-      "angle_deg": 0.073
-    },
-    {
       "name": "ダン沢ノ頭",
       "lat": 36.707388,
       "lon": 138.573943,
@@ -2193,6 +2186,15 @@
       "azimuth": 326.05,
       "distance_km": 158.6,
       "angle_deg": 0.0128
+    },
+    {
+      "name": "長倉山",
+      "lat": 36.761443,
+      "lon": 138.817834,
+      "elev": 1439,
+      "azimuth": 326.81,
+      "distance_km": 142.5,
+      "angle_deg": -0.076
     },
     {
       "name": "三国山",
