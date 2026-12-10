@@ -671,18 +671,32 @@ const MIN_VSCALE = 0.1;
 const MAX_VSCALE = 1.0;
 
 // 稜線下グラデーション（空気遠近法）
-const HAZE_NEAR_RGB = [30, 42, 54];     // 近景: 濃い青灰色
-const HAZE_FAR_RGB  = [120, 138, 152];  // 遠景: 霞んだ、やや暗めの色
-const HAZE_DECAY_M  = 45000;            // 減衰の特性距離 [m]（大きいほど霞みにくい）
+// 05_export_json.py の HAZE_* と合わせること（05 はこの色の誤差でブレークポイントを間引く）
+// 山の多い 50〜160km で色が飽和しないよう、特性距離を長めにとっている
+const HAZE_NEAR_RGB = [20, 30, 42];     // 近景: 濃い青灰色
+const HAZE_FAR_RGB  = [150, 166, 180];  // 遠景: 霞んだ明るい灰青色
+const HAZE_DECAY_M  = 100000;           // 減衰の特性距離 [m]（大きいほど霞みにくい）
 
-// 距離 [m] → 稜線の塗り色（指数減衰による空気遠近法）
-function hazeColor(distM) {
+// 谷霞: 手前の尾根の稜線のすぐ上（＝奥の山の麓）を霞色に寄せ、山並みの前後を見分けやすくする
+// 尾根の境目は 05 がブレークポイントの 3 番目の要素 1 で印を付けている
+const MIST_RGB      = [185, 198, 208];  // 霞の色
+const MIST_DEG      = 0.06;             // 霞の高さ [度]（稜線から上へこの幅で薄れる）
+const MIST_STRENGTH = 0.35;             // 霞の最大の濃さ（0〜1）
+const MIST_FULL_KM  = 30;               // 尾根の前後の距離の差がこれ以上で最大の濃さ [km]
+
+// 距離 [m] → 霞の度合い t（0 = 近景色, 1 = 遠景色。指数減衰による空気遠近法）
+function hazeT(distM) {
   const d = isFinite(distM) ? Math.max(0, distM) : 0;
-  const t = 1 - Math.exp(-d / HAZE_DECAY_M);
-  const r = HAZE_NEAR_RGB[0] + (HAZE_FAR_RGB[0] - HAZE_NEAR_RGB[0]) * t;
-  const g = HAZE_NEAR_RGB[1] + (HAZE_FAR_RGB[1] - HAZE_NEAR_RGB[1]) * t;
-  const b = HAZE_NEAR_RGB[2] + (HAZE_FAR_RGB[2] - HAZE_NEAR_RGB[2]) * t;
-  return `rgb(${r.toFixed(0)},${g.toFixed(0)},${b.toFixed(0)})`;
+  return 1 - Math.exp(-d / HAZE_DECAY_M);
+}
+
+// 霞の度合い t と谷霞の濃さ w → 塗り色
+function hazeColorT(t, w = 0) {
+  const c = [0, 1, 2].map(i => {
+    const base = HAZE_NEAR_RGB[i] + (HAZE_FAR_RGB[i] - HAZE_NEAR_RGB[i]) * t;
+    return base + (MIST_RGB[i] - base) * w;
+  });
+  return `rgb(${c[0].toFixed(0)},${c[1].toFixed(0)},${c[2].toFixed(0)})`;
 }
 
 // ═══════════════════════════════════════════════
@@ -786,17 +800,57 @@ function buildRidgeCache(canvasH, angleMin, angleMax, angleSpan, azMin, azSpan, 
       const grad = ctx.createLinearGradient(0, yTop, 0, canvasH);
       const offsetOf = elevDeg =>
         Math.min(1, Math.max(0, (anToPx(elevDeg) - yTop) / (canvasH - yTop)));
+      const ts = colBps.map(bp => hazeT(bp[1] * 1000));
 
-      // 最も遠いブレークポイント（頂上）から最も近いブレークポイント（麓）へ、
-      // 各点の仰角位置に色ストップを置いてなだらかに繋ぐ
-      grad.addColorStop(0, hazeColor(colBps[n - 1][1] * 1000));
-      let prevOffset = 0;
-      for (let k = n - 2; k >= 0; k--) {
-        const offset = Math.max(prevOffset, offsetOf(colBps[k][0]));
-        grad.addColorStop(offset, hazeColor(colBps[k][1] * 1000));
-        prevOffset = offset;
+      // 仰角 a での霞の度合い（ブレークポイント間を仰角方向に直線補間）。
+      // 呼び出しは仰角の降順なので、探索位置 cur を引き継いで O(n) に抑える
+      let cur = n - 2;
+      const tAt = a => {
+        if (a >= colBps[n - 1][0]) return ts[n - 1];
+        if (a <= colBps[0][0]) return ts[0];
+        while (cur > 0 && colBps[cur][0] >= a) cur--;
+        const e0 = colBps[cur][0], e1 = colBps[cur + 1][0];
+        return e1 > e0 ? ts[cur] + (ts[cur + 1] - ts[cur]) * (a - e0) / (e1 - e0) : ts[cur + 1];
+      };
+
+      // 尾根の境目: [手前の尾根の稜線の仰角, 谷霞の濃さ]
+      const edges = [];
+      for (let k = 0; k < n - 1; k++) {
+        if (colBps[k][2]) {
+          const jumpKm = colBps[k + 1][1] - colBps[k][1];
+          edges.push([colBps[k][0], Math.min(1, jumpKm / MIST_FULL_KM) * MIST_STRENGTH]);
+        }
       }
-      grad.addColorStop(1, hazeColor(colBps[0][1] * 1000));
+      // 仰角 a での谷霞の濃さ（稜線の真上で最大、MIST_DEG 上で 0）
+      const mistAt = a => {
+        let w = 0;
+        for (const [e, s] of edges) {
+          if (a > e && a < e + MIST_DEG) w = Math.max(w, s * (1 - (a - e) / MIST_DEG));
+        }
+        return w;
+      };
+
+      // 色ストップを置く仰角（上から下へ）: 各ブレークポイントと、谷霞の上端
+      const angles = colBps.map(bp => bp[0]);
+      for (const [e] of edges) angles.push(e + MIST_DEG);
+      angles.sort((p, q) => q - p);
+      const edgeSet = new Set(edges.map(([e]) => e));
+
+      // 最も遠い点（頂上）から最も近い点（麓）へ、各仰角位置に色ストップを置いてなだらかに繋ぐ。
+      // 尾根の境目では同じ位置に 2 つのストップ（上: 谷霞あり、下: なし）を置いて霞の縁を切る
+      grad.addColorStop(0, hazeColorT(tAt(haX), mistAt(haX)));
+      let prevOffset = 0;
+      const addStop = (a, w) => {
+        const offset = Math.max(prevOffset, offsetOf(a));
+        grad.addColorStop(offset, hazeColorT(tAt(a), w));
+        prevOffset = offset;
+      };
+      for (const a of angles) {
+        if (a >= haX) continue;
+        if (edgeSet.has(a)) addStop(a, mistAt(a + 1e-9));
+        addStop(a, mistAt(a));
+      }
+      grad.addColorStop(1, hazeColorT(ts[0]));
       ctx.fillStyle = grad;
     } else {
       ctx.fillStyle = fallbackGrad;
