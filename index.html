@@ -212,6 +212,23 @@
     #usage-btn[hidden] + #about-btn { margin-left: auto; }
     #about-btn .label-short { display: none; }
 
+    /* 全画面ボタン: ヘッダーの右端（「このサイトについて」の右）。
+       全画面にするとブラウザのアドレスバーや下部ツールバーが隠れ、ビューアを広く使える。
+       全画面に対応しないブラウザや、ホーム画面から全画面で起動した場合は隠す */
+    #fullscreen-btn {
+      flex-shrink: 0;
+      background: rgba(100,150,200,0.25);
+      border: 1px solid rgba(170,204,238,0.4);
+      color: var(--ui-accent);
+      padding: 3px 10px;
+      border-radius: 3px;
+      cursor: pointer;
+      font-size: 0.74rem;
+      font-family: var(--font-main);
+    }
+    #fullscreen-btn:hover { background: rgba(100,150,200,0.5); }
+    #fullscreen-btn[hidden] { display: none; }
+
     /* ── 説明パネル（このサイトについて） ──────
        見た目は各ビューアのクレジットパネルにそろえる。
        本文は HTML に直接書いてあるので、検索エンジンが読める */
@@ -344,6 +361,7 @@
     <span class="subtitle" id="subtitle"></span>
     <button id="usage-btn">使い方</button>
     <button id="about-btn" aria-haspopup="dialog" aria-controls="about-overlay"><span class="label-full">このサイトについて</span><span class="label-short">概要</span></button>
+    <button id="fullscreen-btn" hidden>全画面</button>
   </div>
 
   <iframe id="viewer" title="山の端ビューア"></iframe>
@@ -572,6 +590,48 @@ aboutOverlay.querySelectorAll("a[data-view]").forEach(a => {
     closeAbout();
   });
 });
+
+// ═══════════════════════════════════════════════
+// 全画面表示
+// ═══════════════════════════════════════════════
+// Webページからブラウザのツールバーを消すことはできないが、
+// 利用者のタップを受けて Fullscreen API で全画面にすれば、
+// アドレスバーや下部ツールバーを隠してビューアを広く使える。
+// iframe ごと全画面になるので、各ビューアは改変不要（大きさの変化は resize で伝わる）
+const fullscreenBtn = document.getElementById("fullscreen-btn");
+const root = document.documentElement;
+
+function fullscreenElement() {
+  return document.fullscreenElement || document.webkitFullscreenElement || null;
+}
+function updateFullscreenBtn() {
+  fullscreenBtn.textContent = fullscreenElement() ? "全画面解除" : "全画面";
+}
+
+{
+  const supported = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+  // ホーム画面から起動した場合（manifest の display: fullscreen 等）はツールバーが無いので不要
+  const launchedAsApp =
+    matchMedia("(display-mode: fullscreen), (display-mode: standalone)").matches ||
+    navigator.standalone === true;
+  fullscreenBtn.hidden = !supported || launchedAsApp;
+}
+
+fullscreenBtn.addEventListener("click", () => {
+  try {
+    if (fullscreenElement()) {
+      (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    } else {
+      const req = root.requestFullscreen || root.webkitRequestFullscreen;
+      const p = req.call(root, { navigationUI: "hide" });
+      if (p && p.catch) p.catch(err => console.warn("全画面にできませんでした:", err));
+    }
+  } catch (e) {
+    console.warn("全画面にできませんでした:", e);
+  }
+});
+document.addEventListener("fullscreenchange", updateFullscreenBtn);
+document.addEventListener("webkitfullscreenchange", updateFullscreenBtn);
 
 showView(initialView());
 
