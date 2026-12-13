@@ -5,6 +5,10 @@
     "alt": 241.2,
     "name": "東京都庁展望室"
   },
+  "source": {
+    "name": "OpenStreetMap (Overpass API)",
+    "osm_timestamp": "2026-12-12T23:46:08Z"
+  },
   "filter": {
     "az_range": [
       220.0,

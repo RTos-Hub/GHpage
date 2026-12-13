@@ -5,6 +5,10 @@
     "alt": 353.4,
     "name": "東京スカイツリー展望デッキ"
   },
+  "source": {
+    "name": "OpenStreetMap (Overpass API)",
+    "osm_timestamp": "2026-12-12T23:52:18Z"
+  },
   "filter": {
     "az_range": [
       230.0,
@@ -721,6 +725,16 @@
       "prominence_m": 42
     },
     {
+      "name": "P.1378",
+      "lat": 35.526272,
+      "lon": 138.803415,
+      "elev": 1378,
+      "azimuth": 257.7,
+      "distance_km": 93.5,
+      "angle_deg": 0.262,
+      "prominence_m": 333
+    },
+    {
       "name": "笊ヶ岳",
       "lat": 35.424164,
       "lon": 138.259482,
@@ -729,6 +743,16 @@
       "distance_km": 144.2,
       "angle_deg": 0.3407,
       "prominence_m": 221
+    },
+    {
+      "name": "P.1491",
+      "lat": 35.531678,
+      "lon": 138.805989,
+      "elev": 1491,
+      "azimuth": 258.03,
+      "distance_km": 93.1,
+      "angle_deg": 0.3354,
+      "prominence_m": 423
     },
     {
       "name": "甚之函山",
@@ -749,6 +773,16 @@
       "distance_km": 69.2,
       "angle_deg": 0.0684,
       "prominence_m": 95
+    },
+    {
+      "name": "P.1582",
+      "lat": 35.539468,
+      "lon": 138.805958,
+      "elev": 1582,
+      "azimuth": 258.55,
+      "distance_km": 93.0,
+      "angle_deg": 0.3935,
+      "prominence_m": 427
     },
     {
       "name": "矢平山",
