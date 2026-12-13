@@ -1,14 +1,12 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1FQSNDTT3R"></script>
+  <!-- Google tag (GTM ID で実装) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K6SZN2BD"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
-    gtag('config', 'G-1FQSNDTT3R');
   </script>
 
   <meta charset="UTF-8">
@@ -20,18 +18,18 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
   <!-- 検索エンジン向け基本設定 -->
-  <title>東京都庁展望室から見える山並みシミュレーター | 地形データ再現</title>
-  <meta name="description" content="東京都庁の展望室から見える富士山や奥多摩などの山並みを地形データから再現したWebツール。視覚的に山の名前や配置を確認できます。">
+  <title>練馬区役所展望ロビーから見える山並みシミュレーター | 地形データ再現</title>
+  <meta name="description" content="練馬区役所の展望ロビーから見える富士山や奥多摩などの山並みを地形データから再現したWebツール。視覚的に山の名前や配置を確認できます。">
   <!-- canonical・構造化データ（JSON-LD）: SEO 対策のため追記（ビューアの動作には影響しない） -->
-  <link rel="canonical" href="https://rtos-hub.github.io/GHpage/TC/">
+  <link rel="canonical" href="https://rtos-hub.github.io/GHpage/NC/">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "東京都庁展望室から見える山並みシミュレーター",
-    "url": "https://rtos-hub.github.io/GHpage/TC/",
-    "description": "東京都庁の展望室から見える富士山や奥多摩などの山並みを地形データから再現したWebツール。視覚的に山の名前や配置を確認できます。",
-    "image": "https://rtos-hub.github.io/GHpage/TC/ogp.png",
+    "name": "練馬区役所展望ロビーから見える山並みシミュレーター",
+    "url": "https://rtos-hub.github.io/GHpage/NC/",
+    "description": "練馬区役所の展望ロビーから見える富士山や奥多摩などの山並みを地形データから再現したWebツール。視覚的に山の名前や配置を確認できます。",
+    "image": "https://rtos-hub.github.io/GHpage/NC/ogp.png",
     "inLanguage": "ja",
     "applicationCategory": "TravelApplication",
     "operatingSystem": "Any",
@@ -44,12 +42,12 @@
     },
     "about": {
       "@type": "Place",
-      "name": "東京都庁展望室",
+      "name": "練馬区役所展望ロビー",
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 35.69,
-        "longitude": 139.692,
-        "elevation": 239.7
+        "latitude": 35.736,
+        "longitude": 139.652,
+        "elevation": 120.9
       }
     },
     "isPartOf": {
@@ -59,15 +57,15 @@
     }
   }
   </script>
-  <meta name="keywords" content="東京都庁,展望室,山,稜線,地形データ">
+  <meta name="keywords" content="練馬区役所,展望ロビー,山,稜線,地形データ">
 
   <meta name="google-site-verification" content="5EFQY2j4xA6YwSnMCd0jZUmXuqOqqt65Y9Ba-PZkMbk" />
 
   <!-- OGP (Open Graph Protocol) -->
-  <meta property="og:title" content="東京都庁展望室からの山並みシミュレーター">
-  <meta property="og:description" content="東京都庁展望室から見える稜線を地形データから再現。スマホ対応。タップで山名、両端タップで山移動、ピンチで倍率変更、ドラッグで方位変更。">
-  <meta property="og:image" content="https://rtos-hub.github.io/GHpage/TC/ogp.png">
-  <meta property="og:url" content="https://rtos-hub.github.io/GHpage/TC/">
+  <meta property="og:title" content="練馬区役所展望ロビーからの山並みシミュレーター">
+  <meta property="og:description" content="練馬区役所展望ロビーから見える稜線を地形データから再現。スマホ対応。タップで山名、両端タップで山移動、ピンチで倍率変更、ドラッグで方位変更。">
+  <meta property="og:image" content="https://rtos-hub.github.io/GHpage/NC/ogp.png">
+  <meta property="og:url" content="https://rtos-hub.github.io/GHpage/NC/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
 
@@ -550,7 +548,7 @@
 
   <div id="header">
     <h1>山の端</h1>
-    <span class="subtitle">東京都庁展望室（35.690°N 139.692°E、標高239.7m）から見た西方の稜線</span>
+    <span class="subtitle">練馬区役所展望ロビー（35.736°N 139.652°E、標高120.9m）から見た西方の稜線</span>
     <button id="usage-btn">使い方</button>
   </div>
 
@@ -678,6 +676,10 @@ const MAX_VSCALE = 1.0;
 const HAZE_NEAR_RGB = [20, 30, 42];     // 近景: 濃い青灰色
 const HAZE_FAR_RGB  = [150, 166, 180];  // 遠景: 霞んだ明るい灰青色
 const HAZE_DECAY_M  = 100000;           // 減衰の特性距離 [m]（大きいほど霞みにくい）
+// 色を決める距離の下限 [m]。視点が低い（地上）と、近景の建物・樹木のブレークポイントが
+// 稜線下の低い仰角に並び、暗い色の帯になる。これより近い点は、この距離の色で塗る。
+// 谷霞も、これより近い境目（市街地や丘の輪郭）にはかけない。
+const HAZE_MIN_DIST_M = 40000;
 
 // 谷霞: 手前の尾根の稜線のすぐ上（＝奥の山の麓）を霞色に寄せ、山並みの前後を見分けやすくする
 // 尾根の境目は 05 がブレークポイントの 3 番目の要素 1 で印を付けている
@@ -688,7 +690,7 @@ const MIST_FULL_KM  = 30;               // 尾根の前後の距離の差がこ�
 
 // 距離 [m] → 霞の度合い t（0 = 近景色, 1 = 遠景色。指数減衰による空気遠近法）
 function hazeT(distM) {
-  const d = isFinite(distM) ? Math.max(0, distM) : 0;
+  const d = isFinite(distM) ? Math.max(HAZE_MIN_DIST_M, distM) : HAZE_MIN_DIST_M;
   return 1 - Math.exp(-d / HAZE_DECAY_M);
 }
 
@@ -820,7 +822,7 @@ function buildRidgeCache(canvasH, angleMin, angleMax, angleSpan, azMin, azSpan, 
       // 尾根の境目: [手前の尾根の稜線の仰角, 谷霞の濃さ]
       const edges = [];
       for (let k = 0; k < n - 1; k++) {
-        if (colBps[k][2]) {
+        if (colBps[k][2] && colBps[k][1] * 1000 >= HAZE_MIN_DIST_M) {
           const jumpKm = colBps[k + 1][1] - colBps[k][1];
           edges.push([colBps[k][0], Math.min(1, jumpKm / MIST_FULL_KM) * MIST_STRENGTH]);
         }
@@ -1649,7 +1651,6 @@ async function init() {
   }
 }
 
-// ── 操作ガイド（起動時に1回だけ表示。タップで閉じる）──
 const usageHint = document.getElementById("usage-hint");
 let usageHintShown = false;
 function showUsageHint() { usageHintShown = true; usageHint.classList.remove("hidden"); }
