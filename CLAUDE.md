@@ -16,4 +16,6 @@
       
             - index.html : 各ビューアを iframe で読み込み、ビューア側のヘッダーを隠して、代わりに視点リストボックス付きのヘッダーを表示します。視点は URL の ?v=SJ|NC|TC|ST → 前回の選択（localStorage）→ 既定値（東京スカイツリー）の順に決まります。
 
+              ヘッダー右端の「全画面」ボタンは、Fullscreen API でページ全体（iframe ごと）を全画面にし、ブラウザのアドレスバーや下部ツールバー（Android Chrome の横画面で表示領域を狭める）を隠します。全画面中は「全画面解除」になります。全画面に対応しないブラウザ（iPhone の Safari など）と、ホーム画面から起動した場合（display-mode が fullscreen / standalone）はボタンを隠します。
+
             - sw.js / manifest.json : ルート用。sw.js はルート直下のファイルだけを扱い、サブフォルダには関与しません。
