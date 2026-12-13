@@ -806,7 +806,9 @@ function buildRidgeCache(canvasH, angleMin, angleMax, angleSpan, azMin, azSpan, 
       // 呼び出しは仰角の降順なので、探索位置 cur を引き継いで O(n) に抑える
       let cur = n - 2;
       const tAt = a => {
-        if (a >= colBps[n - 1][0]) return ts[n - 1];
+        // 丸めで手前の稜線と奥の山頂が同じ仰角になることがあるため、等号は含めない
+        // （含めると境目の下側も遠景色になり、その列だけ明るい縦線になる）
+        if (a > colBps[n - 1][0]) return ts[n - 1];
         if (a <= colBps[0][0]) return ts[0];
         while (cur > 0 && colBps[cur][0] >= a) cur--;
         const e0 = colBps[cur][0], e1 = colBps[cur + 1][0];
