@@ -296,6 +296,23 @@
     }
     #map-btn:hover, #credit-btn:hover, #usage-btn:hover { background: rgba(100,150,200,0.5); }
 
+    /* 全画面ボタン: ヘッダーの右端（「使い方」の右）。見た目は「使い方」ボタンと同じ。
+       全画面にするとブラウザのアドレスバーや下部ツールバーが隠れ、表示領域を広く使える。
+       全画面に対応しないブラウザや、ホーム画面から全画面で起動した場合は隠す */
+    #fullscreen-btn {
+      background: rgba(100,150,200,0.25);
+      border: 1px solid rgba(170,204,238,0.4);
+      color: var(--ui-accent);
+      padding: 3px 10px;
+      border-radius: 3px;
+      cursor: pointer;
+      font-size: 0.74rem;
+      font-family: var(--font-main);
+      flex-shrink: 0;
+    }
+    #fullscreen-btn:hover { background: rgba(100,150,200,0.5); }
+    #fullscreen-btn[hidden] { display: none; }
+
     /* ── 地図オーバーレイ ───────────────────── */
     #map-overlay {
       position: fixed;
@@ -552,6 +569,7 @@
     <h1>山の端</h1>
     <span class="subtitle">東京都庁展望室（35.690°N 139.692°E、標高239.7m）から見た西方の稜線</span>
     <button id="usage-btn">使い方</button>
+    <button id="fullscreen-btn" hidden>全画面</button>
   </div>
 
   <div id="toolbar">
@@ -1715,6 +1733,46 @@ init();
   hint.addEventListener("click", dismiss);
   hint.addEventListener("touchend", function (e) { e.preventDefault(); dismiss(); });
 })();
+
+// ═══════════════════════════════════════════════
+// 全画面表示
+// ═══════════════════════════════════════════════
+// Webページからブラウザのツールバーを消すことはできないが、
+// 利用者のタップを受けて Fullscreen API で全画面にすれば、
+// アドレスバーや下部ツールバーを隠して表示領域を広く使える。
+// 大きさの変化は resize イベントで描画処理に伝わる
+{
+  const fullscreenBtn = document.getElementById("fullscreen-btn");
+  const root = document.documentElement;
+  const fullscreenElement = () =>
+    document.fullscreenElement || document.webkitFullscreenElement || null;
+  const updateFullscreenBtn = () => {
+    fullscreenBtn.textContent = fullscreenElement() ? "全画面解除" : "全画面";
+  };
+
+  const supported = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+  // ホーム画面から起動した場合（manifest の display: fullscreen 等）はツールバーが無いので不要
+  const launchedAsApp =
+    matchMedia("(display-mode: fullscreen), (display-mode: standalone)").matches ||
+    navigator.standalone === true;
+  fullscreenBtn.hidden = !supported || launchedAsApp;
+
+  fullscreenBtn.addEventListener("click", () => {
+    try {
+      if (fullscreenElement()) {
+        (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      } else {
+        const req = root.requestFullscreen || root.webkitRequestFullscreen;
+        const p = req.call(root, { navigationUI: "hide" });
+        if (p && p.catch) p.catch(err => console.warn("全画面にできませんでした:", err));
+      }
+    } catch (e) {
+      console.warn("全画面にできませんでした:", e);
+    }
+  });
+  document.addEventListener("fullscreenchange", updateFullscreenBtn);
+  document.addEventListener("webkitfullscreenchange", updateFullscreenBtn);
+}
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js').catch(err => {
