@@ -619,6 +619,8 @@
     <p>大円距離・地球曲率・大気屈折補正を考慮して、地平線仰角プロファイルを算出しています。</p>
     <p>詳細は <a href="https://zenn.dev/rtoszn/articles/9516fce2bdd556" target="_blank" rel="noopener">地形データで作る東京都庁展望室から見た山並み稜線シミュレーター</a>（Zenn投稿）</p>
     <h3>標高データ（地平線計算用 DEM）</h3>
+    <p>「<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>（標高タイル（基盤地図情報数値標高モデル DEM10B））」（国土地理院）を加工して作成</p>
+    <h3>地図の標高データ</h3>
     <p>SRTM data courtesy of the U.S. Geological Survey and NASA</p>
     <p>配信: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a>（Mapzen由来、CC BY 4.0）</p>
     <h3>山頂位置情報</h3>
@@ -868,11 +870,13 @@ function buildRidgeCache(canvasH, angleMin, angleMax, angleSpan, azMin, azSpan, 
         prevOffset = offset;
       };
       for (const a of angles) {
-        if (a >= haX) continue;
+        if (a >= haX || a <= angleMin) continue;
         if (edgeSet.has(a)) addStop(a, mistAt(a + 1e-9));
         addStop(a, mistAt(a));
       }
-      grad.addColorStop(1, hazeColorT(ts[0]));
+      // 画面の下端には、その仰角での色を置く。下端より下の点の色を使うと、間引きで残った点が
+      // 列ごとに違うため、下端付近の暗さが列ごとに変わり、縦じまになる
+      grad.addColorStop(1, hazeColorT(tAt(angleMin), mistAt(angleMin)));
       ctx.fillStyle = grad;
     } else {
       ctx.fillStyle = fallbackGrad;
@@ -1007,10 +1011,11 @@ function draw() {
   // 目盛りラベル類は塗りつぶしより後に描いて上に重ねる
   const compassMap = {
     225: "南西", 247.5: "西南西", 270: "西",
-    292.5: "西北西", 315: "北西",  337.5: "北北西"
+    292.5: "西北西", 315: "北西",  337.5: "北北西", 360: "北"
   };
-  const azTicks = [220,225,230,235,240,245,250,255,260,265,270,
-                   275,280,285,290,295,300,305,310,315,320,325,330,335,340];
+  // 目盛りは JSON の方位角範囲（stats.az_min〜az_max）から 5° ごとに生成
+  const azTicks = [];
+  for (let a = Math.ceil(stats.az_min / 5) * 5; a <= stats.az_max; a += 5) azTicks.push(a);
   ctx.save();
   ctx.fillStyle   = "rgba(255,255,255,0.85)";
   ctx.font        = `${Math.max(10, Math.min(12, degPx * 0.18))}px 'Courier New'`;

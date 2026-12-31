@@ -7,12 +7,12 @@
   },
   "source": {
     "name": "OpenStreetMap (Overpass API)",
-    "osm_timestamp": "2026-12-13T01:12:08Z"
+    "osm_timestamp": "2026-12-31T07:00:21Z"
   },
   "filter": {
     "az_range": [
       220.0,
-      340.0
+      360.0
     ],
     "dist_max_km": 160.0,
     "elev_min_m": 590.0,
@@ -32,7 +32,7 @@
       "azimuth": 222.71,
       "distance_km": 78.1,
       "angle_deg": 0.6548,
-      "prominence_m": 167
+      "prominence_m": 162
     },
     {
       "name": "神山",
@@ -42,7 +42,7 @@
       "azimuth": 223.37,
       "distance_km": 77.7,
       "angle_deg": 0.7227,
-      "prominence_m": 160
+      "prominence_m": 159
     },
     {
       "name": "冠ヶ岳",
@@ -62,7 +62,7 @@
       "azimuth": 225.46,
       "distance_km": 47.8,
       "angle_deg": 1.2568,
-      "prominence_m": 428
+      "prominence_m": 434
     },
     {
       "name": "西沢ノ頭",
@@ -72,7 +72,7 @@
       "azimuth": 226.73,
       "distance_km": 47.2,
       "angle_deg": 1.0859,
-      "prominence_m": 145
+      "prominence_m": 129
     },
     {
       "name": "三峰山",
@@ -82,7 +82,7 @@
       "azimuth": 226.76,
       "distance_km": 45.1,
       "angle_deg": 0.9519,
-      "prominence_m": 349
+      "prominence_m": 354
     },
     {
       "name": "二ノ塔",
@@ -92,7 +92,7 @@
       "azimuth": 227.44,
       "distance_km": 50.7,
       "angle_deg": 1.0419,
-      "prominence_m": 55
+      "prominence_m": 45
     },
     {
       "name": "華厳山",
@@ -102,7 +102,7 @@
       "azimuth": 227.69,
       "distance_km": 40.1,
       "angle_deg": 0.6365,
-      "prominence_m": 231
+      "prominence_m": 280
     },
     {
       "name": "三ノ塔",
@@ -112,7 +112,7 @@
       "azimuth": 227.95,
       "distance_km": 50.8,
       "angle_deg": 1.1085,
-      "prominence_m": 273
+      "prominence_m": 262
     },
     {
       "name": "辺室山",
@@ -122,7 +122,7 @@
       "azimuth": 228.64,
       "distance_km": 42.6,
       "angle_deg": 0.6382,
-      "prominence_m": 40
+      "prominence_m": 47
     },
     {
       "name": "烏尾山",
@@ -132,7 +132,7 @@
       "azimuth": 228.65,
       "distance_km": 51.0,
       "angle_deg": 1.0254,
-      "prominence_m": 298
+      "prominence_m": 286
     },
     {
       "name": "経ヶ岳",
@@ -142,7 +142,7 @@
       "azimuth": 228.95,
       "distance_km": 39.9,
       "angle_deg": 0.6864,
-      "prominence_m": 279
+      "prominence_m": 350
     },
     {
       "name": "行者岳",
@@ -152,7 +152,7 @@
       "azimuth": 229.42,
       "distance_km": 50.8,
       "angle_deg": 1.0808,
-      "prominence_m": 296
+      "prominence_m": 287
     },
     {
       "name": "鍋嵐",
@@ -172,7 +172,7 @@
       "azimuth": 230.23,
       "distance_km": 47.9,
       "angle_deg": 0.8084,
-      "prominence_m": 75
+      "prominence_m": 55
     },
     {
       "name": "新大日",
@@ -182,7 +182,7 @@
       "azimuth": 230.38,
       "distance_km": 50.7,
       "angle_deg": 1.2637,
-      "prominence_m": 210
+      "prominence_m": 200
     },
     {
       "name": "革籠石山",
@@ -192,7 +192,7 @@
       "azimuth": 230.59,
       "distance_km": 40.2,
       "angle_deg": 0.6884,
-      "prominence_m": 272
+      "prominence_m": 357
     },
     {
       "name": "大丸",
@@ -202,7 +202,7 @@
       "azimuth": 231.4,
       "distance_km": 52.2,
       "angle_deg": 1.2659,
-      "prominence_m": 145
+      "prominence_m": 163
     },
     {
       "name": "塔ノ岳",
@@ -212,7 +212,7 @@
       "azimuth": 231.48,
       "distance_km": 51.5,
       "angle_deg": 1.4066,
-      "prominence_m": 259
+      "prominence_m": 278
     },
     {
       "name": "仏果山",
@@ -222,7 +222,7 @@
       "azimuth": 232.0,
       "distance_km": 40.1,
       "angle_deg": 0.8429,
-      "prominence_m": 383
+      "prominence_m": 464
     },
     {
       "name": "高畑山",
@@ -242,7 +242,7 @@
       "azimuth": 233.32,
       "distance_km": 40.3,
       "angle_deg": 0.7781,
-      "prominence_m": 324
+      "prominence_m": 328
     },
     {
       "name": "丹沢山",
@@ -252,7 +252,7 @@
       "azimuth": 233.52,
       "distance_km": 50.1,
       "angle_deg": 1.5414,
-      "prominence_m": 380
+      "prominence_m": 383
     },
     {
       "name": "西峰",
@@ -262,7 +262,7 @@
       "azimuth": 234.32,
       "distance_km": 48.7,
       "angle_deg": 1.3442,
-      "prominence_m": 77
+      "prominence_m": 83
     },
     {
       "name": "中峰",
@@ -272,7 +272,7 @@
       "azimuth": 234.35,
       "distance_km": 48.2,
       "angle_deg": 1.3739,
-      "prominence_m": 306
+      "prominence_m": 309
     },
     {
       "name": "東峰",
@@ -282,7 +282,7 @@
       "azimuth": 234.47,
       "distance_km": 47.5,
       "angle_deg": 1.3813,
-      "prominence_m": 430
+      "prominence_m": 433
     },
     {
       "name": "鬼ヶ岩ノ頭",
@@ -292,7 +292,7 @@
       "azimuth": 235.32,
       "distance_km": 50.8,
       "angle_deg": 1.5618,
-      "prominence_m": 361
+      "prominence_m": 354
     },
     {
       "name": "蛭ヶ岳",
@@ -302,7 +302,7 @@
       "azimuth": 236.16,
       "distance_km": 51.1,
       "angle_deg": 1.6221,
-      "prominence_m": 575
+      "prominence_m": 597
     },
     {
       "name": "ミカゲ沢ノ頭",
@@ -312,7 +312,7 @@
       "azimuth": 236.48,
       "distance_km": 51.9,
       "angle_deg": 1.3145,
-      "prominence_m": 3
+      "prominence_m": -4
     },
     {
       "name": "檜洞丸",
@@ -322,7 +322,7 @@
       "azimuth": 237.4,
       "distance_km": 54.3,
       "angle_deg": 1.4275,
-      "prominence_m": 126
+      "prominence_m": 143
     },
     {
       "name": "ガタクリ峰",
@@ -332,7 +332,7 @@
       "azimuth": 238.38,
       "distance_km": 46.6,
       "angle_deg": 0.824,
-      "prominence_m": 270
+      "prominence_m": 258
     },
     {
       "name": "姫次",
@@ -342,7 +342,7 @@
       "azimuth": 239.01,
       "distance_km": 50.0,
       "angle_deg": 1.3922,
-      "prominence_m": 271
+      "prominence_m": 281
     },
     {
       "name": "袖平山",
@@ -362,7 +362,7 @@
       "azimuth": 239.95,
       "distance_km": 48.0,
       "angle_deg": 1.2769,
-      "prominence_m": 311
+      "prominence_m": 337
     },
     {
       "name": "宝永山",
@@ -372,7 +372,7 @@
       "azimuth": 240.4,
       "distance_km": 89.4,
       "angle_deg": 1.347,
-      "prominence_m": 429
+      "prominence_m": 432
     },
     {
       "name": "焼山",
@@ -382,7 +382,7 @@
       "azimuth": 240.6,
       "distance_km": 46.1,
       "angle_deg": 1.0779,
-      "prominence_m": 476
+      "prominence_m": 457
     },
     {
       "name": "駒ヶ岳",
@@ -392,7 +392,7 @@
       "azimuth": 242.01,
       "distance_km": 90.1,
       "angle_deg": 1.9815,
-      "prominence_m": 569
+      "prominence_m": 567
     },
     {
       "name": "朝日岳",
@@ -402,7 +402,7 @@
       "azimuth": 242.04,
       "distance_km": 89.9,
       "angle_deg": 1.9969,
-      "prominence_m": 668
+      "prominence_m": 676
     },
     {
       "name": "浅間岳",
@@ -412,7 +412,7 @@
       "azimuth": 242.04,
       "distance_km": 90.1,
       "angle_deg": 1.9853,
-      "prominence_m": 568
+      "prominence_m": 587
     },
     {
       "name": "三島岳",
@@ -422,7 +422,7 @@
       "azimuth": 242.04,
       "distance_km": 90.2,
       "angle_deg": 1.9887,
-      "prominence_m": 520
+      "prominence_m": 523
     },
     {
       "name": "伊豆岳",
@@ -432,7 +432,7 @@
       "azimuth": 242.16,
       "distance_km": 89.8,
       "angle_deg": 2.0108,
-      "prominence_m": 694
+      "prominence_m": 711
     },
     {
       "name": "剣ヶ峰",
@@ -442,7 +442,7 @@
       "azimuth": 242.2,
       "distance_km": 90.4,
       "angle_deg": 2.0106,
-      "prominence_m": 443
+      "prominence_m": 434
     },
     {
       "name": "大室山",
@@ -452,7 +452,7 @@
       "azimuth": 242.24,
       "distance_km": 55.2,
       "angle_deg": 1.3838,
-      "prominence_m": 703
+      "prominence_m": 697
     },
     {
       "name": "成就岳",
@@ -462,7 +462,7 @@
       "azimuth": 242.25,
       "distance_km": 89.7,
       "angle_deg": 2.0043,
-      "prominence_m": 753
+      "prominence_m": 730
     },
     {
       "name": "久須志岳",
@@ -472,7 +472,7 @@
       "azimuth": 242.38,
       "distance_km": 89.7,
       "angle_deg": 1.9979,
-      "prominence_m": 732
+      "prominence_m": 748
     },
     {
       "name": "白山岳",
@@ -482,7 +482,7 @@
       "azimuth": 242.5,
       "distance_km": 89.9,
       "angle_deg": 2.0123,
-      "prominence_m": 693
+      "prominence_m": 682
     },
     {
       "name": "加入道山",
@@ -492,7 +492,7 @@
       "azimuth": 243.08,
       "distance_km": 57.0,
       "angle_deg": 1.1547,
-      "prominence_m": 202
+      "prominence_m": 180
     },
     {
       "name": "中ノ岳",
@@ -502,7 +502,7 @@
       "azimuth": 243.92,
       "distance_km": 68.6,
       "angle_deg": 0.872,
-      "prominence_m": 102
+      "prominence_m": 74
     },
     {
       "name": "前ノ岳",
@@ -512,7 +512,7 @@
       "azimuth": 244.6,
       "distance_km": 68.1,
       "angle_deg": 0.9327,
-      "prominence_m": 233
+      "prominence_m": 239
     },
     {
       "name": "石老山",
@@ -522,7 +522,7 @@
       "azimuth": 245.07,
       "distance_km": 41.6,
       "angle_deg": 0.7299,
-      "prominence_m": 120
+      "prominence_m": 101
     },
     {
       "name": "御正体山",
@@ -542,7 +542,7 @@
       "azimuth": 245.81,
       "distance_km": 52.5,
       "angle_deg": 0.8863,
-      "prominence_m": 270
+      "prominence_m": 263
     },
     {
       "name": "長尾",
@@ -552,7 +552,7 @@
       "azimuth": 245.91,
       "distance_km": 53.6,
       "angle_deg": 0.9231,
-      "prominence_m": 213
+      "prominence_m": 199
     },
     {
       "name": "菜畑山",
@@ -572,7 +572,7 @@
       "azimuth": 246.88,
       "distance_km": 62.4,
       "angle_deg": 1.0637,
-      "prominence_m": 55
+      "prominence_m": 57
     },
     {
       "name": "赤鞍ヶ岳",
@@ -582,7 +582,7 @@
       "azimuth": 247.4,
       "distance_km": 57.2,
       "angle_deg": 1.0317,
-      "prominence_m": 341
+      "prominence_m": 324
     },
     {
       "name": "高尾山",
@@ -592,7 +592,7 @@
       "azimuth": 248.3,
       "distance_km": 35.4,
       "angle_deg": 0.7556,
-      "prominence_m": 241
+      "prominence_m": 274
     },
     {
       "name": "二十六夜山",
@@ -602,7 +602,7 @@
       "azimuth": 248.33,
       "distance_km": 64.4,
       "angle_deg": 0.8606,
-      "prominence_m": 49
+      "prominence_m": 50
     },
     {
       "name": "二十六夜山",
@@ -612,7 +612,7 @@
       "azimuth": 248.99,
       "distance_km": 54.6,
       "angle_deg": 0.7561,
-      "prominence_m": 87
+      "prominence_m": 88
     },
     {
       "name": "小仏城山",
@@ -622,7 +622,7 @@
       "azimuth": 250.21,
       "distance_km": 37.1,
       "angle_deg": 0.8174,
-      "prominence_m": 215
+      "prominence_m": 206
     },
     {
       "name": "倉岳山",
@@ -632,7 +632,7 @@
       "azimuth": 251.73,
       "distance_km": 56.0,
       "angle_deg": 0.7457,
-      "prominence_m": 49
+      "prominence_m": 39
     },
     {
       "name": "P.1491",
@@ -642,7 +642,7 @@
       "azimuth": 252.26,
       "distance_km": 76.3,
       "angle_deg": 0.787,
-      "prominence_m": 3
+      "prominence_m": -5
     },
     {
       "name": "富士見台",
@@ -652,7 +652,7 @@
       "azimuth": 252.32,
       "distance_km": 34.5,
       "angle_deg": 0.8031,
-      "prominence_m": 294
+      "prominence_m": 318
     },
     {
       "name": "P.1582",
@@ -662,7 +662,7 @@
       "azimuth": 252.88,
       "distance_km": 76.0,
       "angle_deg": 0.8603,
-      "prominence_m": -16
+      "prominence_m": 19
     },
     {
       "name": "景信山",
@@ -672,7 +672,7 @@
       "azimuth": 253.07,
       "distance_km": 37.0,
       "angle_deg": 0.9088,
-      "prominence_m": 142
+      "prominence_m": 130
     },
     {
       "name": "木無山",
@@ -682,7 +682,7 @@
       "azimuth": 253.5,
       "distance_km": 76.0,
       "angle_deg": 0.9735,
-      "prominence_m": 157
+      "prominence_m": 153
     },
     {
       "name": "三ツ峠山",
@@ -692,7 +692,7 @@
       "azimuth": 253.61,
       "distance_km": 75.4,
       "angle_deg": 1.0262,
-      "prominence_m": 270
+      "prominence_m": 279
     },
     {
       "name": "御巣鷹山",
@@ -702,7 +702,7 @@
       "azimuth": 253.99,
       "distance_km": 75.3,
       "angle_deg": 1.0195,
-      "prominence_m": 230
+      "prominence_m": 248
     },
     {
       "name": "茶臼山",
@@ -712,7 +712,7 @@
       "azimuth": 254.57,
       "distance_km": 75.7,
       "angle_deg": 0.8134,
-      "prominence_m": -19
+      "prominence_m": -6
     },
     {
       "name": "杉の丸",
@@ -722,7 +722,7 @@
       "azimuth": 254.6,
       "distance_km": 36.2,
       "angle_deg": 0.7529,
-      "prominence_m": 292
+      "prominence_m": 299
     },
     {
       "name": "黒岳",
@@ -732,7 +732,7 @@
       "azimuth": 254.93,
       "distance_km": 80.5,
       "angle_deg": 0.9279,
-      "prominence_m": 93
+      "prominence_m": 105
     },
     {
       "name": "堂所山",
@@ -742,7 +742,7 @@
       "azimuth": 254.94,
       "distance_km": 38.7,
       "angle_deg": 0.8647,
-      "prominence_m": 108
+      "prominence_m": 97
     },
     {
       "name": "陣馬山",
@@ -762,7 +762,7 @@
       "azimuth": 257.77,
       "distance_km": 55.0,
       "angle_deg": 0.9222,
-      "prominence_m": 91
+      "prominence_m": 92
     },
     {
       "name": "醍醐丸",
@@ -772,7 +772,7 @@
       "azimuth": 258.31,
       "distance_km": 41.2,
       "angle_deg": 0.9802,
-      "prominence_m": 193
+      "prominence_m": 198
     },
     {
       "name": "連行峰",
@@ -782,7 +782,7 @@
       "azimuth": 259.11,
       "distance_km": 42.8,
       "angle_deg": 1.1305,
-      "prominence_m": 250
+      "prominence_m": 239
     },
     {
       "name": "茅丸",
@@ -792,7 +792,7 @@
       "azimuth": 259.59,
       "distance_km": 43.3,
       "angle_deg": 1.1176,
-      "prominence_m": 211
+      "prominence_m": 206
     },
     {
       "name": "三国山",
@@ -802,7 +802,7 @@
       "azimuth": 259.65,
       "distance_km": 43.8,
       "angle_deg": 1.0237,
-      "prominence_m": 11
+      "prominence_m": 13
     },
     {
       "name": "生藤山",
@@ -812,7 +812,7 @@
       "azimuth": 259.69,
       "distance_km": 43.7,
       "angle_deg": 1.0677,
-      "prominence_m": 73
+      "prominence_m": 75
     },
     {
       "name": "雨降山",
@@ -822,7 +822,7 @@
       "azimuth": 260.47,
       "distance_km": 52.2,
       "angle_deg": 1.037,
-      "prominence_m": 47
+      "prominence_m": 36
     },
     {
       "name": "熊倉山",
@@ -832,7 +832,7 @@
       "azimuth": 260.62,
       "distance_km": 44.3,
       "angle_deg": 1.0166,
-      "prominence_m": 66
+      "prominence_m": 65
     },
     {
       "name": "権現山",
@@ -842,7 +842,7 @@
       "azimuth": 261.14,
       "distance_km": 53.6,
       "angle_deg": 1.1417,
-      "prominence_m": 234
+      "prominence_m": 226
     },
     {
       "name": "市道山",
@@ -852,7 +852,7 @@
       "azimuth": 261.53,
       "distance_km": 40.0,
       "angle_deg": 0.9154,
-      "prominence_m": 176
+      "prominence_m": 175
     },
     {
       "name": "麻生山",
@@ -872,7 +872,7 @@
       "azimuth": 262.36,
       "distance_km": 56.1,
       "angle_deg": 0.9602,
-      "prominence_m": 116
+      "prominence_m": 110
     },
     {
       "name": "ハマイバ丸",
@@ -882,7 +882,7 @@
       "azimuth": 262.66,
       "distance_km": 69.1,
       "angle_deg": 1.1429,
-      "prominence_m": 170
+      "prominence_m": 173
     },
     {
       "name": "土俵岳",
@@ -892,7 +892,7 @@
       "azimuth": 263.38,
       "distance_km": 47.6,
       "angle_deg": 0.9682,
-      "prominence_m": 72
+      "prominence_m": 67
     },
     {
       "name": "大蔵高丸",
@@ -902,7 +902,7 @@
       "azimuth": 263.69,
       "distance_km": 69.2,
       "angle_deg": 1.1646,
-      "prominence_m": 167
+      "prominence_m": 177
     },
     {
       "name": "姥子山",
@@ -912,7 +912,7 @@
       "azimuth": 263.82,
       "distance_km": 64.7,
       "angle_deg": 1.0371,
-      "prominence_m": 71
+      "prominence_m": 64
     },
     {
       "name": "臼杵山",
@@ -922,7 +922,7 @@
       "azimuth": 264.21,
       "distance_km": 40.2,
       "angle_deg": 0.9778,
-      "prominence_m": 267
+      "prominence_m": 227
     },
     {
       "name": "丸山",
@@ -932,7 +932,7 @@
       "azimuth": 264.37,
       "distance_km": 49.3,
       "angle_deg": 1.0283,
-      "prominence_m": 74
+      "prominence_m": 67
     },
     {
       "name": "雁ヶ腹摺山",
@@ -942,7 +942,7 @@
       "azimuth": 264.68,
       "distance_km": 65.6,
       "angle_deg": 1.3382,
-      "prominence_m": 384
+      "prominence_m": 381
     },
     {
       "name": "大峰",
@@ -952,7 +952,17 @@
       "azimuth": 264.77,
       "distance_km": 61.0,
       "angle_deg": 1.0352,
-      "prominence_m": 120
+      "prominence_m": 121
+    },
+    {
+      "name": "赤岩ノ丸",
+      "lat": 35.686702,
+      "lon": 138.87003,
+      "elev": 1792,
+      "azimuth": 264.79,
+      "distance_km": 67.0,
+      "angle_deg": 1.2312,
+      "prominence_m": 18
     },
     {
       "name": "黒岳",
@@ -962,7 +972,7 @@
       "azimuth": 265.04,
       "distance_km": 67.9,
       "angle_deg": 1.3728,
-      "prominence_m": 152
+      "prominence_m": 155
     },
     {
       "name": "大樺ノ頭",
@@ -972,7 +982,7 @@
       "azimuth": 265.4,
       "distance_km": 64.8,
       "angle_deg": 1.2758,
-      "prominence_m": 254
+      "prominence_m": 243
     },
     {
       "name": "大羽根山",
@@ -982,7 +992,7 @@
       "azimuth": 266.19,
       "distance_km": 49.8,
       "angle_deg": 0.894,
-      "prominence_m": 9
+      "prominence_m": 2
     },
     {
       "name": "牛奥ノ雁ヶ腹摺山",
@@ -992,7 +1002,7 @@
       "azimuth": 266.68,
       "distance_km": 68.0,
       "angle_deg": 1.3713,
-      "prominence_m": 409
+      "prominence_m": 403
     },
     {
       "name": "松生山",
@@ -1002,7 +1012,7 @@
       "azimuth": 266.71,
       "distance_km": 44.2,
       "angle_deg": 0.9769,
-      "prominence_m": 202
+      "prominence_m": 195
     },
     {
       "name": "槙寄山",
@@ -1012,7 +1022,7 @@
       "azimuth": 266.84,
       "distance_km": 52.3,
       "angle_deg": 1.0468,
-      "prominence_m": 85
+      "prominence_m": 80
     },
     {
       "name": "小金沢山",
@@ -1032,7 +1042,7 @@
       "azimuth": 267.71,
       "distance_km": 58.0,
       "angle_deg": 1.0595,
-      "prominence_m": 96
+      "prominence_m": 83
     },
     {
       "name": "大沢山",
@@ -1042,7 +1052,7 @@
       "azimuth": 268.94,
       "distance_km": 53.6,
       "angle_deg": 1.3262,
-      "prominence_m": 332
+      "prominence_m": 345
     },
     {
       "name": "三頭山 東峰",
@@ -1052,7 +1062,7 @@
       "azimuth": 269.56,
       "distance_km": 53.6,
       "angle_deg": 1.3725,
-      "prominence_m": 270
+      "prominence_m": 257
     },
     {
       "name": "三頭山 西峰",
@@ -1062,7 +1072,7 @@
       "azimuth": 269.6,
       "distance_km": 53.8,
       "angle_deg": 1.3664,
-      "prominence_m": 259
+      "prominence_m": 243
     },
     {
       "name": "三頭山 中央峰",
@@ -1072,7 +1082,7 @@
       "azimuth": 269.6,
       "distance_km": 53.6,
       "angle_deg": 1.3755,
-      "prominence_m": 267
+      "prominence_m": 251
     },
     {
       "name": "馬頭刈山",
@@ -1082,7 +1092,7 @@
       "azimuth": 269.82,
       "distance_km": 40.0,
       "angle_deg": 1.0442,
-      "prominence_m": 285
+      "prominence_m": 299
     },
     {
       "name": "大菩薩嶺",
@@ -1092,7 +1102,7 @@
       "azimuth": 270.68,
       "distance_km": 68.9,
       "angle_deg": 1.403,
-      "prominence_m": 355
+      "prominence_m": 345
     },
     {
       "name": "大岳山",
@@ -1102,7 +1112,7 @@
       "azimuth": 273.3,
       "distance_km": 43.2,
       "angle_deg": 1.4505,
-      "prominence_m": 497
+      "prominence_m": 500
     },
     {
       "name": "御前山",
@@ -1112,7 +1122,7 @@
       "azimuth": 273.67,
       "distance_km": 47.7,
       "angle_deg": 1.4455,
-      "prominence_m": 87
+      "prominence_m": 71
     },
     {
       "name": "惣岳山",
@@ -1122,7 +1132,7 @@
       "azimuth": 273.89,
       "distance_km": 48.2,
       "angle_deg": 1.3512,
-      "prominence_m": 99
+      "prominence_m": 100
     },
     {
       "name": "麻生山",
@@ -1132,7 +1142,7 @@
       "azimuth": 274.38,
       "distance_km": 38.7,
       "angle_deg": 0.9543,
-      "prominence_m": 299
+      "prominence_m": 298
     },
     {
       "name": "鍋割山",
@@ -1142,7 +1152,7 @@
       "azimuth": 275.26,
       "distance_km": 42.6,
       "angle_deg": 1.2268,
-      "prominence_m": 310
+      "prominence_m": 290
     },
     {
       "name": "日の出山",
@@ -1152,7 +1162,7 @@
       "azimuth": 276.1,
       "distance_km": 39.9,
       "angle_deg": 1.0706,
-      "prominence_m": 366
+      "prominence_m": 359
     },
     {
       "name": "御岳山",
@@ -1162,7 +1172,7 @@
       "azimuth": 276.11,
       "distance_km": 41.6,
       "angle_deg": 1.0531,
-      "prominence_m": 5
+      "prominence_m": -3
     },
     {
       "name": "乾徳山",
@@ -1172,7 +1182,7 @@
       "azimuth": 276.47,
       "distance_km": 81.1,
       "angle_deg": 1.0844,
-      "prominence_m": 93
+      "prominence_m": 98
     },
     {
       "name": "遠見山",
@@ -1182,7 +1192,7 @@
       "azimuth": 276.91,
       "distance_km": 85.0,
       "angle_deg": 1.1425,
-      "prominence_m": 68
+      "prominence_m": 90
     },
     {
       "name": "笠盛山",
@@ -1192,7 +1202,7 @@
       "azimuth": 277.21,
       "distance_km": 81.6,
       "angle_deg": 1.1028,
-      "prominence_m": 13
+      "prominence_m": 17
     },
     {
       "name": "高峰山",
@@ -1202,7 +1212,7 @@
       "azimuth": 277.34,
       "distance_km": 38.7,
       "angle_deg": 0.8967,
-      "prominence_m": 84
+      "prominence_m": 92
     },
     {
       "name": "三室山",
@@ -1212,7 +1222,7 @@
       "azimuth": 277.39,
       "distance_km": 37.2,
       "angle_deg": 0.7786,
-      "prominence_m": 326
+      "prominence_m": 321
     },
     {
       "name": "大塚山",
@@ -1222,7 +1232,7 @@
       "azimuth": 277.54,
       "distance_km": 41.9,
       "angle_deg": 1.0295,
-      "prominence_m": 176
+      "prominence_m": 163
     },
     {
       "name": "熊倉山",
@@ -1242,7 +1252,7 @@
       "azimuth": 278.91,
       "distance_km": 43.9,
       "angle_deg": 0.7582,
-      "prominence_m": 23
+      "prominence_m": 27
     },
     {
       "name": "三ノ木戸山",
@@ -1262,7 +1272,7 @@
       "azimuth": 279.31,
       "distance_km": 51.3,
       "angle_deg": 1.3981,
-      "prominence_m": 331
+      "prominence_m": 325
     },
     {
       "name": "七ッ石山",
@@ -1272,7 +1282,7 @@
       "azimuth": 279.48,
       "distance_km": 59.1,
       "angle_deg": 1.4272,
-      "prominence_m": -1
+      "prominence_m": -3
     },
     {
       "name": "飛龍山",
@@ -1292,7 +1302,7 @@
       "azimuth": 279.77,
       "distance_km": 56.3,
       "angle_deg": 1.4864,
-      "prominence_m": 39
+      "prominence_m": 42
     },
     {
       "name": "将門馬場",
@@ -1302,7 +1312,7 @@
       "azimuth": 279.81,
       "distance_km": 52.2,
       "angle_deg": 1.3423,
-      "prominence_m": -17
+      "prominence_m": 7
     },
     {
       "name": "城山",
@@ -1312,7 +1322,7 @@
       "azimuth": 279.87,
       "distance_km": 52.9,
       "angle_deg": 1.3904,
-      "prominence_m": 27
+      "prominence_m": 30
     },
     {
       "name": "鷹巣山",
@@ -1322,7 +1332,7 @@
       "azimuth": 280.25,
       "distance_km": 54.6,
       "angle_deg": 1.56,
-      "prominence_m": 256
+      "prominence_m": 252
     },
     {
       "name": "三ッ山",
@@ -1332,7 +1342,7 @@
       "azimuth": 281.04,
       "distance_km": 64.1,
       "angle_deg": 1.45,
-      "prominence_m": 13
+      "prominence_m": 3
     },
     {
       "name": "小雲取山",
@@ -1342,7 +1352,7 @@
       "azimuth": 281.34,
       "distance_km": 60.7,
       "angle_deg": 1.5481,
-      "prominence_m": 238
+      "prominence_m": 236
     },
     {
       "name": "雲取山",
@@ -1352,7 +1362,7 @@
       "azimuth": 281.89,
       "distance_km": 61.2,
       "angle_deg": 1.6054,
-      "prominence_m": 376
+      "prominence_m": 390
     },
     {
       "name": "本仁田山",
@@ -1362,7 +1372,7 @@
       "azimuth": 281.99,
       "distance_km": 46.6,
       "angle_deg": 1.2636,
-      "prominence_m": 429
+      "prominence_m": 420
     },
     {
       "name": "惣岳山",
@@ -1372,7 +1382,7 @@
       "azimuth": 282.29,
       "distance_km": 39.7,
       "angle_deg": 0.8691,
-      "prominence_m": 223
+      "prominence_m": 218
     },
     {
       "name": "木賊山",
@@ -1382,7 +1392,7 @@
       "azimuth": 282.96,
       "distance_km": 80.9,
       "angle_deg": 1.3999,
-      "prominence_m": 56
+      "prominence_m": 54
     },
     {
       "name": "雁坂嶺",
@@ -1392,7 +1402,7 @@
       "azimuth": 283.23,
       "distance_km": 76.5,
       "angle_deg": 1.3791,
-      "prominence_m": 53
+      "prominence_m": 50
     },
     {
       "name": "甲武信ヶ岳",
@@ -1402,7 +1412,7 @@
       "azimuth": 283.28,
       "distance_km": 81.4,
       "angle_deg": 1.39,
-      "prominence_m": 49
+      "prominence_m": 37
     },
     {
       "name": "天祖山",
@@ -1412,7 +1422,7 @@
       "azimuth": 283.68,
       "distance_km": 57.3,
       "angle_deg": 1.4508,
-      "prominence_m": 282
+      "prominence_m": 274
     },
     {
       "name": "赤久奈山",
@@ -1422,17 +1432,7 @@
       "azimuth": 283.92,
       "distance_km": 43.6,
       "angle_deg": 0.9803,
-      "prominence_m": 98
-    },
-    {
-      "name": "滝入ノ峰",
-      "lat": 35.854816,
-      "lon": 139.053082,
-      "elev": 1310,
-      "azimuth": 283.99,
-      "distance_km": 51.5,
-      "angle_deg": 1.2025,
-      "prominence_m": -14
+      "prominence_m": 108
     },
     {
       "name": "岩茸石山",
@@ -1442,7 +1442,7 @@
       "azimuth": 284.12,
       "distance_km": 39.9,
       "angle_deg": 0.9164,
-      "prominence_m": 123
+      "prominence_m": 134
     },
     {
       "name": "高水山",
@@ -1462,17 +1462,17 @@
       "azimuth": 284.41,
       "distance_km": 61.0,
       "angle_deg": 1.521,
-      "prominence_m": 204
+      "prominence_m": 224
     },
     {
-      "name": "川苔山",
+      "name": "川乗山",
       "lat": 35.850806,
       "lon": 139.106885,
       "elev": 1363,
       "azimuth": 284.87,
       "distance_km": 46.7,
       "angle_deg": 1.4315,
-      "prominence_m": 336
+      "prominence_m": 355
     },
     {
       "name": "和名倉山",
@@ -1482,7 +1482,7 @@
       "azimuth": 284.91,
       "distance_km": 68.1,
       "angle_deg": 1.4077,
-      "prominence_m": -6
+      "prominence_m": -8
     },
     {
       "name": "水松山",
@@ -1492,7 +1492,7 @@
       "azimuth": 285.45,
       "distance_km": 57.9,
       "angle_deg": 1.4083,
-      "prominence_m": 65
+      "prominence_m": 59
     },
     {
       "name": "長沢山",
@@ -1502,7 +1502,7 @@
       "azimuth": 285.46,
       "distance_km": 59.0,
       "angle_deg": 1.411,
-      "prominence_m": 66
+      "prominence_m": 59
     },
     {
       "name": "タワ尾根ノ頭",
@@ -1512,7 +1512,7 @@
       "azimuth": 286.01,
       "distance_km": 56.9,
       "angle_deg": 1.4525,
-      "prominence_m": 141
+      "prominence_m": 146
     },
     {
       "name": "日向沢ノ峰",
@@ -1522,7 +1522,7 @@
       "azimuth": 286.61,
       "distance_km": 47.6,
       "angle_deg": 1.3884,
-      "prominence_m": 399
+      "prominence_m": 392
     },
     {
       "name": "黒山",
@@ -1532,7 +1532,7 @@
       "azimuth": 286.65,
       "distance_km": 41.8,
       "angle_deg": 0.9271,
-      "prominence_m": 243
+      "prominence_m": 247
     },
     {
       "name": "天目山",
@@ -1542,7 +1542,7 @@
       "azimuth": 286.79,
       "distance_km": 51.7,
       "angle_deg": 1.4906,
-      "prominence_m": 89
+      "prominence_m": 83
     },
     {
       "name": "桂谷ノ峰",
@@ -1562,7 +1562,7 @@
       "azimuth": 287.02,
       "distance_km": 49.1,
       "angle_deg": 1.4729,
-      "prominence_m": 192
+      "prominence_m": 199
     },
     {
       "name": "大栗山",
@@ -1572,7 +1572,7 @@
       "azimuth": 287.17,
       "distance_km": 53.1,
       "angle_deg": 1.4568,
-      "prominence_m": 53
+      "prominence_m": 48
     },
     {
       "name": "仙元峠",
@@ -1582,7 +1582,7 @@
       "azimuth": 287.22,
       "distance_km": 49.6,
       "angle_deg": 1.4214,
-      "prominence_m": 114
+      "prominence_m": 117
     },
     {
       "name": "棒ノ嶺（棒ノ折山）",
@@ -1592,7 +1592,7 @@
       "azimuth": 287.47,
       "distance_km": 42.8,
       "angle_deg": 1.0682,
-      "prominence_m": 343
+      "prominence_m": 332
     },
     {
       "name": "七跳山",
@@ -1602,7 +1602,7 @@
       "azimuth": 287.62,
       "distance_km": 54.2,
       "angle_deg": 1.4855,
-      "prominence_m": 194
+      "prominence_m": 196
     },
     {
       "name": "酉谷山",
@@ -1612,7 +1612,7 @@
       "azimuth": 287.69,
       "distance_km": 56.5,
       "angle_deg": 1.4731,
-      "prominence_m": -6
+      "prominence_m": -7
     },
     {
       "name": "槇ノ尾山",
@@ -1622,7 +1622,7 @@
       "azimuth": 287.77,
       "distance_km": 43.6,
       "angle_deg": 1.01,
-      "prominence_m": 143
+      "prominence_m": 150
     },
     {
       "name": "日向谷ノ頭",
@@ -1632,7 +1632,7 @@
       "azimuth": 288.01,
       "distance_km": 55.7,
       "angle_deg": 1.4845,
-      "prominence_m": 45
+      "prominence_m": 38
     },
     {
       "name": "仁田山",
@@ -1652,7 +1652,7 @@
       "azimuth": 288.1,
       "distance_km": 56.6,
       "angle_deg": 1.4003,
-      "prominence_m": -3
+      "prominence_m": -1
     },
     {
       "name": "大平山",
@@ -1662,7 +1662,7 @@
       "azimuth": 288.36,
       "distance_km": 53.3,
       "angle_deg": 1.4631,
-      "prominence_m": 287
+      "prominence_m": 280
     },
     {
       "name": "立橋山",
@@ -1672,7 +1672,7 @@
       "azimuth": 288.94,
       "distance_km": 55.4,
       "angle_deg": 1.3172,
-      "prominence_m": -10
+      "prominence_m": -12
     },
     {
       "name": "赤岩ノ頭",
@@ -1692,7 +1692,7 @@
       "azimuth": 289.81,
       "distance_km": 47.1,
       "angle_deg": 1.235,
-      "prominence_m": 362
+      "prominence_m": 386
     },
     {
       "name": "大ヨケの頭",
@@ -1702,7 +1702,7 @@
       "azimuth": 290.6,
       "distance_km": 44.0,
       "angle_deg": 0.7707,
-      "prominence_m": 217
+      "prominence_m": 220
     },
     {
       "name": "金比羅山",
@@ -1712,7 +1712,7 @@
       "azimuth": 291.07,
       "distance_km": 42.4,
       "angle_deg": 0.6625,
-      "prominence_m": 96
+      "prominence_m": 87
     },
     {
       "name": "有間山 橋小屋ノ頭",
@@ -1722,7 +1722,7 @@
       "azimuth": 291.07,
       "distance_km": 47.0,
       "angle_deg": 1.176,
-      "prominence_m": 299
+      "prominence_m": 288
     },
     {
       "name": "藤棚山",
@@ -1732,7 +1732,7 @@
       "azimuth": 291.46,
       "distance_km": 45.0,
       "angle_deg": 0.9352,
-      "prominence_m": 338
+      "prominence_m": 322
     },
     {
       "name": "蕨山",
@@ -1742,7 +1742,7 @@
       "azimuth": 291.67,
       "distance_km": 46.1,
       "angle_deg": 1.0582,
-      "prominence_m": 273
+      "prominence_m": 276
     },
     {
       "name": "ヤシンタイノ頭",
@@ -1762,7 +1762,7 @@
       "azimuth": 291.98,
       "distance_km": 47.9,
       "angle_deg": 1.0378,
-      "prominence_m": 78
+      "prominence_m": 55
     },
     {
       "name": "横倉山",
@@ -1772,7 +1772,7 @@
       "azimuth": 294.0,
       "distance_km": 49.7,
       "angle_deg": 1.1307,
-      "prominence_m": 219
+      "prominence_m": 229
     },
     {
       "name": "豆口山",
@@ -1782,7 +1782,7 @@
       "azimuth": 294.25,
       "distance_km": 41.4,
       "angle_deg": 0.6441,
-      "prominence_m": 144
+      "prominence_m": 140
     },
     {
       "name": "大持山",
@@ -1792,7 +1792,7 @@
       "azimuth": 294.29,
       "distance_km": 50.1,
       "angle_deg": 1.2298,
-      "prominence_m": 317
+      "prominence_m": 342
     },
     {
       "name": "小持山",
@@ -1802,7 +1802,7 @@
       "azimuth": 294.87,
       "distance_km": 50.8,
       "angle_deg": 1.1835,
-      "prominence_m": 129
+      "prominence_m": 143
     },
     {
       "name": "中ノ沢ノ頭",
@@ -1812,7 +1812,7 @@
       "azimuth": 295.12,
       "distance_km": 43.7,
       "angle_deg": 0.5833,
-      "prominence_m": 29
+      "prominence_m": 35
     },
     {
       "name": "高畑山",
@@ -1822,7 +1822,7 @@
       "azimuth": 295.42,
       "distance_km": 44.4,
       "angle_deg": 0.6624,
-      "prominence_m": 35
+      "prominence_m": 39
     },
     {
       "name": "子の山",
@@ -1832,7 +1832,7 @@
       "azimuth": 295.78,
       "distance_km": 41.9,
       "angle_deg": 0.634,
-      "prominence_m": 80
+      "prominence_m": 83
     },
     {
       "name": "前武川岳",
@@ -1842,7 +1842,7 @@
       "azimuth": 296.28,
       "distance_km": 47.6,
       "angle_deg": 0.9642,
-      "prominence_m": 153
+      "prominence_m": 151
     },
     {
       "name": "古御岳",
@@ -1852,7 +1852,7 @@
       "azimuth": 296.33,
       "distance_km": 45.0,
       "angle_deg": 0.821,
-      "prominence_m": 259
+      "prominence_m": 256
     },
     {
       "name": "武川岳",
@@ -1862,37 +1862,37 @@
       "azimuth": 296.61,
       "distance_km": 48.1,
       "angle_deg": 1.0098,
-      "prominence_m": 215
+      "prominence_m": 250
     },
     {
       "name": "武甲山",
-      "lat": 35.951612,
-      "lon": 139.097776,
+      "lat": 35.951771,
+      "lon": 139.097819,
       "elev": 1304,
-      "azimuth": 296.78,
+      "azimuth": 296.8,
       "distance_km": 51.4,
-      "angle_deg": 1.1991,
-      "prominence_m": 191
+      "angle_deg": 1.199,
+      "prominence_m": 205
     },
     {
       "name": "伊豆ヶ岳",
-      "lat": 35.926941,
-      "lon": 139.160641,
+      "lat": 35.926913,
+      "lon": 139.160689,
       "elev": 851,
-      "azimuth": 296.89,
+      "azimuth": 296.88,
       "distance_km": 45.1,
-      "angle_deg": 0.8442,
-      "prominence_m": 289
+      "angle_deg": 0.8443,
+      "prominence_m": 304
     },
     {
       "name": "五輪山",
-      "lat": 35.92981,
-      "lon": 139.160525,
+      "lat": 35.929698,
+      "lon": 139.160523,
       "elev": 770,
-      "azimuth": 297.24,
+      "azimuth": 297.23,
       "distance_km": 45.3,
-      "angle_deg": 0.7379,
-      "prominence_m": 214
+      "angle_deg": 0.738,
+      "prominence_m": 227
     },
     {
       "name": "蔦岩山",
@@ -1902,7 +1902,7 @@
       "azimuth": 297.29,
       "distance_km": 48.6,
       "angle_deg": 0.9388,
-      "prominence_m": 154
+      "prominence_m": 169
     },
     {
       "name": "焼山",
@@ -1912,7 +1912,7 @@
       "azimuth": 298.55,
       "distance_km": 49.0,
       "angle_deg": 0.7475,
-      "prominence_m": 125
+      "prominence_m": 128
     },
     {
       "name": "川越山",
@@ -1922,7 +1922,7 @@
       "azimuth": 299.33,
       "distance_km": 46.0,
       "angle_deg": 0.7338,
-      "prominence_m": 300
+      "prominence_m": 318
     },
     {
       "name": "正丸山",
@@ -1932,7 +1932,7 @@
       "azimuth": 299.74,
       "distance_km": 46.1,
       "angle_deg": 0.7153,
-      "prominence_m": 298
+      "prominence_m": 292
     },
     {
       "name": "二子山",
@@ -1942,7 +1942,7 @@
       "azimuth": 299.88,
       "distance_km": 48.8,
       "angle_deg": 0.7914,
-      "prominence_m": 105
+      "prominence_m": 108
     },
     {
       "name": "甲仁田山",
@@ -1952,7 +1952,7 @@
       "azimuth": 299.98,
       "distance_km": 48.1,
       "angle_deg": 0.7665,
-      "prominence_m": 136
+      "prominence_m": 133
     },
     {
       "name": "二子山雌岳",
@@ -1962,7 +1962,7 @@
       "azimuth": 300.02,
       "distance_km": 48.8,
       "angle_deg": 0.775,
-      "prominence_m": 140
+      "prominence_m": 145
     },
     {
       "name": "虚空蔵山",
@@ -1972,7 +1972,7 @@
       "azimuth": 301.82,
       "distance_km": 41.0,
       "angle_deg": 0.6399,
-      "prominence_m": 8
+      "prominence_m": 22
     },
     {
       "name": "ツツジ山",
@@ -1982,7 +1982,7 @@
       "azimuth": 303.24,
       "distance_km": 45.4,
       "angle_deg": 0.8739,
-      "prominence_m": 69
+      "prominence_m": 72
     },
     {
       "name": "飯盛山(龍ヶ谷富士)",
@@ -1992,7 +1992,7 @@
       "azimuth": 303.64,
       "distance_km": 42.7,
       "angle_deg": 0.8375,
-      "prominence_m": 153
+      "prominence_m": 142
     },
     {
       "name": "丸山",
@@ -2002,7 +2002,7 @@
       "azimuth": 304.06,
       "distance_km": 48.7,
       "angle_deg": 0.8853,
-      "prominence_m": 31
+      "prominence_m": 45
     },
     {
       "name": "川木沢ノ頭",
@@ -2012,7 +2012,7 @@
       "azimuth": 306.08,
       "distance_km": 48.0,
       "angle_deg": 0.8001,
-      "prominence_m": 228
+      "prominence_m": 246
     },
     {
       "name": "剣ヶ峰",
@@ -2022,7 +2022,7 @@
       "azimuth": 306.82,
       "distance_km": 47.4,
       "angle_deg": 0.8178,
-      "prominence_m": 330
+      "prominence_m": 342
     },
     {
       "name": "堂平山",
@@ -2032,7 +2032,7 @@
       "azimuth": 307.8,
       "distance_km": 47.6,
       "angle_deg": 0.8131,
-      "prominence_m": 363
+      "prominence_m": 352
     },
     {
       "name": "大霧山",
@@ -2042,7 +2042,7 @@
       "azimuth": 308.54,
       "distance_km": 51.9,
       "angle_deg": 0.5915,
-      "prominence_m": -12
+      "prominence_m": -15
     },
     {
       "name": "笠山",
@@ -2052,7 +2052,7 @@
       "azimuth": 309.12,
       "distance_km": 48.4,
       "angle_deg": 0.7454,
-      "prominence_m": 309
+      "prominence_m": 300
     },
     {
       "name": "愛宕山",
@@ -2062,7 +2062,7 @@
       "azimuth": 311.48,
       "distance_km": 54.1,
       "angle_deg": 0.4318,
-      "prominence_m": 115
+      "prominence_m": 109
     },
     {
       "name": "皇鈴山",
@@ -2072,7 +2072,7 @@
       "azimuth": 312.15,
       "distance_km": 54.6,
       "angle_deg": 0.4501,
-      "prominence_m": 223
+      "prominence_m": 227
     },
     {
       "name": "登谷山",
@@ -2082,7 +2082,7 @@
       "azimuth": 312.86,
       "distance_km": 55.4,
       "angle_deg": 0.4261,
-      "prominence_m": 219
+      "prominence_m": 229
     },
     {
       "name": "三沢雨乞山",
@@ -2092,7 +2092,7 @@
       "azimuth": 313.07,
       "distance_km": 55.9,
       "angle_deg": 0.408,
-      "prominence_m": 164
+      "prominence_m": 161
     },
     {
       "name": "御飯岳",
@@ -2102,7 +2102,7 @@
       "azimuth": 313.89,
       "distance_km": 142.5,
       "angle_deg": 0.2921,
-      "prominence_m": 87
+      "prominence_m": 106
     },
     {
       "name": "笹塒山",
@@ -2112,7 +2112,7 @@
       "azimuth": 314.81,
       "distance_km": 115.5,
       "angle_deg": 0.2207,
-      "prominence_m": 80
+      "prominence_m": 87
     },
     {
       "name": "米無山",
@@ -2122,7 +2122,7 @@
       "azimuth": 314.83,
       "distance_km": 136.2,
       "angle_deg": 0.235,
-      "prominence_m": 82
+      "prominence_m": 51
     },
     {
       "name": "本白根山",
@@ -2132,7 +2132,7 @@
       "azimuth": 315.57,
       "distance_km": 137.4,
       "angle_deg": 0.3487,
-      "prominence_m": 386
+      "prominence_m": 422
     },
     {
       "name": "逢ノ峰",
@@ -2142,7 +2142,7 @@
       "azimuth": 316.04,
       "distance_km": 138.0,
       "angle_deg": 0.3169,
-      "prominence_m": 185
+      "prominence_m": 194
     },
     {
       "name": "草津白根山",
@@ -2152,7 +2152,7 @@
       "azimuth": 316.14,
       "distance_km": 139.3,
       "angle_deg": 0.3247,
-      "prominence_m": 116
+      "prominence_m": 125
     },
     {
       "name": "横手山",
@@ -2162,7 +2162,7 @@
       "azimuth": 316.88,
       "distance_km": 141.3,
       "angle_deg": 0.3633,
-      "prominence_m": 300
+      "prominence_m": 293
     },
     {
       "name": "高間山",
@@ -2172,7 +2172,7 @@
       "azimuth": 318.2,
       "distance_km": 124.3,
       "angle_deg": 0.1111,
-      "prominence_m": 44
+      "prominence_m": 62
     },
     {
       "name": "赤石山",
@@ -2182,7 +2182,7 @@
       "azimuth": 318.4,
       "distance_km": 143.1,
       "angle_deg": 0.2656,
-      "prominence_m": 330
+      "prominence_m": 302
     },
     {
       "name": "寺小屋峰",
@@ -2192,7 +2192,7 @@
       "azimuth": 318.74,
       "distance_km": 145.5,
       "angle_deg": 0.2493,
-      "prominence_m": 94
+      "prominence_m": 104
     },
     {
       "name": "湯ノ沢の頭",
@@ -2202,7 +2202,7 @@
       "azimuth": 318.84,
       "distance_km": 142.5,
       "angle_deg": 0.2243,
-      "prominence_m": 142
+      "prominence_m": 121
     },
     {
       "name": "李が嶽",
@@ -2222,7 +2222,7 @@
       "azimuth": 319.33,
       "distance_km": 141.6,
       "angle_deg": 0.2527,
-      "prominence_m": 56
+      "prominence_m": 58
     },
     {
       "name": "岩菅山",
@@ -2232,7 +2232,7 @@
       "azimuth": 319.95,
       "distance_km": 145.4,
       "angle_deg": 0.3177,
-      "prominence_m": 45
+      "prominence_m": 34
     },
     {
       "name": "榛名山・掃部ヶ岳",
@@ -2242,7 +2242,17 @@
       "azimuth": 320.32,
       "distance_km": 106.1,
       "angle_deg": 0.3422,
-      "prominence_m": 257
+      "prominence_m": 204
+    },
+    {
+      "name": "鐘撞山",
+      "lat": 36.439209,
+      "lon": 138.890966,
+      "elev": 839,
+      "azimuth": 320.33,
+      "distance_km": 100.6,
+      "angle_deg": 0.058,
+      "prominence_m": 70
     },
     {
       "name": "裏岩菅山",
@@ -2252,17 +2262,7 @@
       "azimuth": 320.48,
       "distance_km": 145.8,
       "angle_deg": 0.3312,
-      "prominence_m": 141
-    },
-    {
-      "name": "居鞍岳",
-      "lat": 36.490865,
-      "lon": 138.841296,
-      "elev": 1340,
-      "azimuth": 320.49,
-      "distance_km": 107.8,
-      "angle_deg": 0.2657,
-      "prominence_m": -19
+      "prominence_m": 130
     },
     {
       "name": "天目山",
@@ -2272,7 +2272,7 @@
       "azimuth": 320.53,
       "distance_km": 104.0,
       "angle_deg": 0.2852,
-      "prominence_m": 267
+      "prominence_m": 295
     },
     {
       "name": "音羽山",
@@ -2282,7 +2282,7 @@
       "azimuth": 320.76,
       "distance_km": 101.4,
       "angle_deg": 0.1504,
-      "prominence_m": 91
+      "prominence_m": 285
     },
     {
       "name": "三ッ峰山",
@@ -2292,7 +2292,7 @@
       "azimuth": 320.9,
       "distance_km": 103.0,
       "angle_deg": 0.3031,
-      "prominence_m": 357
+      "prominence_m": 368
     },
     {
       "name": "髭櫛山",
@@ -2302,7 +2302,7 @@
       "azimuth": 321.17,
       "distance_km": 106.2,
       "angle_deg": 0.2881,
-      "prominence_m": 81
+      "prominence_m": 76
     },
     {
       "name": "烏帽子岳",
@@ -2312,7 +2312,7 @@
       "azimuth": 321.59,
       "distance_km": 145.6,
       "angle_deg": 0.2903,
-      "prominence_m": 2
+      "prominence_m": -12
     },
     {
       "name": "烏帽子ヶ岳",
@@ -2322,7 +2322,7 @@
       "azimuth": 321.61,
       "distance_km": 105.6,
       "angle_deg": 0.3011,
-      "prominence_m": 211
+      "prominence_m": 208
     },
     {
       "name": "鷹ノ巣山",
@@ -2332,7 +2332,7 @@
       "azimuth": 321.74,
       "distance_km": 101.6,
       "angle_deg": 0.1153,
-      "prominence_m": 28
+      "prominence_m": 222
     },
     {
       "name": "八間山",
@@ -2342,7 +2342,7 @@
       "azimuth": 321.9,
       "distance_km": 136.1,
       "angle_deg": 0.2621,
-      "prominence_m": 18
+      "prominence_m": -14
     },
     {
       "name": "相馬山 そうまさん",
@@ -2352,17 +2352,7 @@
       "azimuth": 322.11,
       "distance_km": 103.0,
       "angle_deg": 0.3557,
-      "prominence_m": 385
-    },
-    {
-      "name": "黒渋の頭",
-      "lat": 36.71228,
-      "lon": 138.675558,
-      "elev": 1895,
-      "azimuth": 322.35,
-      "distance_km": 136.2,
-      "angle_deg": 0.2445,
-      "prominence_m": -9
+      "prominence_m": 490
     },
     {
       "name": "孫岳 まごだけ",
@@ -2372,7 +2362,7 @@
       "azimuth": 322.51,
       "distance_km": 103.2,
       "angle_deg": 0.2767,
-      "prominence_m": 202
+      "prominence_m": 216
     },
     {
       "name": "二ツ岳雄岳",
@@ -2382,7 +2372,7 @@
       "azimuth": 322.58,
       "distance_km": 103.4,
       "angle_deg": 0.3118,
-      "prominence_m": 248
+      "prominence_m": 250
     },
     {
       "name": "二ツ岳雌岳",
@@ -2392,7 +2382,7 @@
       "azimuth": 322.66,
       "distance_km": 103.1,
       "angle_deg": 0.2964,
-      "prominence_m": 263
+      "prominence_m": 260
     },
     {
       "name": "大倉山",
@@ -2412,7 +2402,7 @@
       "azimuth": 322.88,
       "distance_km": 137.9,
       "angle_deg": 0.2936,
-      "prominence_m": 228
+      "prominence_m": 207
     },
     {
       "name": "八十三山",
@@ -2422,7 +2412,7 @@
       "azimuth": 322.96,
       "distance_km": 138.7,
       "angle_deg": 0.3056,
-      "prominence_m": 271
+      "prominence_m": 259
     },
     {
       "name": "猟師の頭",
@@ -2432,7 +2422,7 @@
       "azimuth": 323.18,
       "distance_km": 137.9,
       "angle_deg": 0.2899,
-      "prominence_m": 293
+      "prominence_m": 314
     },
     {
       "name": "白砂山",
@@ -2442,7 +2432,7 @@
       "azimuth": 323.62,
       "distance_km": 137.5,
       "angle_deg": 0.3341,
-      "prominence_m": 299
+      "prominence_m": 298
     },
     {
       "name": "木戸山",
@@ -2452,7 +2442,7 @@
       "azimuth": 323.83,
       "distance_km": 132.7,
       "angle_deg": 0.2082,
-      "prominence_m": 180
+      "prominence_m": 322
     },
     {
       "name": "佐武流山",
@@ -2462,7 +2452,7 @@
       "azimuth": 323.88,
       "distance_km": 141.8,
       "angle_deg": 0.3121,
-      "prominence_m": 47
+      "prominence_m": 52
     },
     {
       "name": "上ノ間山",
@@ -2472,7 +2462,7 @@
       "azimuth": 324.23,
       "distance_km": 136.6,
       "angle_deg": 0.2994,
-      "prominence_m": 285
+      "prominence_m": 296
     },
     {
       "name": "忠次郎山",
@@ -2482,7 +2472,7 @@
       "azimuth": 324.89,
       "distance_km": 137.6,
       "angle_deg": 0.3106,
-      "prominence_m": 344
+      "prominence_m": 347
     },
     {
       "name": "コシキノ頭",
@@ -2492,7 +2482,7 @@
       "azimuth": 325.04,
       "distance_km": 133.2,
       "angle_deg": 0.1512,
-      "prominence_m": 40
+      "prominence_m": 392
     },
     {
       "name": "上ノ倉山",
@@ -2502,7 +2492,7 @@
       "azimuth": 325.18,
       "distance_km": 138.0,
       "angle_deg": 0.3155,
-      "prominence_m": 425
+      "prominence_m": 429
     },
     {
       "name": "大黒山",
@@ -2512,7 +2502,7 @@
       "azimuth": 325.54,
       "distance_km": 138.9,
       "angle_deg": 0.2897,
-      "prominence_m": 175
+      "prominence_m": 165
     },
     {
       "name": "センバトノ頭",
@@ -2522,7 +2512,7 @@
       "azimuth": 325.62,
       "distance_km": 137.2,
       "angle_deg": 0.2333,
-      "prominence_m": 193
+      "prominence_m": 334
     },
     {
       "name": "苗場山",
@@ -2532,7 +2522,7 @@
       "azimuth": 326.32,
       "distance_km": 147.4,
       "angle_deg": 0.2389,
-      "prominence_m": 142
+      "prominence_m": 114
     },
     {
       "name": "赤沢山",
@@ -2542,7 +2532,7 @@
       "azimuth": 326.5,
       "distance_km": 130.1,
       "angle_deg": 0.111,
-      "prominence_m": 26
+      "prominence_m": 27
     },
     {
       "name": "稲包山",
@@ -2552,7 +2542,7 @@
       "azimuth": 326.74,
       "distance_km": 133.0,
       "angle_deg": 0.1479,
-      "prominence_m": 76
+      "prominence_m": 85
     },
     {
       "name": "神楽ヶ峰",
@@ -2562,7 +2552,7 @@
       "azimuth": 326.87,
       "distance_km": 147.3,
       "angle_deg": 0.195,
-      "prominence_m": 72
+      "prominence_m": 81
     },
     {
       "name": "十二ケ岳",
@@ -2572,7 +2562,7 @@
       "azimuth": 326.88,
       "distance_km": 112.0,
       "angle_deg": 0.1526,
-      "prominence_m": 105
+      "prominence_m": 193
     },
     {
       "name": "筍山",
@@ -2582,7 +2572,7 @@
       "azimuth": 326.93,
       "distance_km": 138.8,
       "angle_deg": 0.1766,
-      "prominence_m": 148
+      "prominence_m": 163
     },
     {
       "name": "霧ノ塔",
@@ -2592,7 +2582,7 @@
       "azimuth": 327.15,
       "distance_km": 149.3,
       "angle_deg": 0.1628,
-      "prominence_m": 11
+      "prominence_m": 31
     },
     {
       "name": "中之岳",
@@ -2602,7 +2592,7 @@
       "azimuth": 327.17,
       "distance_km": 111.6,
       "angle_deg": 0.1494,
-      "prominence_m": 69
+      "prominence_m": 242
     },
     {
       "name": "小野子山",
@@ -2612,7 +2602,17 @@
       "azimuth": 327.22,
       "distance_km": 110.7,
       "angle_deg": 0.1682,
-      "prominence_m": 99
+      "prominence_m": 391
+    },
+    {
+      "name": "長倉山",
+      "lat": 36.761443,
+      "lon": 138.817834,
+      "elev": 1439,
+      "azimuth": 328.11,
+      "distance_km": 133.3,
+      "angle_deg": 0.0767,
+      "prominence_m": 78
     },
     {
       "name": "三国山",
@@ -2622,7 +2622,27 @@
       "azimuth": 328.7,
       "distance_km": 133.9,
       "angle_deg": 0.1565,
-      "prominence_m": 163
+      "prominence_m": 303
+    },
+    {
+      "name": "破風山",
+      "lat": 36.656745,
+      "lon": 138.920181,
+      "elev": 1068,
+      "azimuth": 328.84,
+      "distance_km": 118.6,
+      "angle_deg": 0.0292,
+      "prominence_m": 114
+    },
+    {
+      "name": "唐沢山",
+      "lat": 36.742598,
+      "lon": 138.856308,
+      "elev": 1243,
+      "azimuth": 328.89,
+      "distance_km": 129.7,
+      "angle_deg": 0.0209,
+      "prominence_m": 28
     },
     {
       "name": "三角山",
@@ -2632,7 +2652,7 @@
       "azimuth": 329.21,
       "distance_km": 135.7,
       "angle_deg": 0.1613,
-      "prominence_m": 198
+      "prominence_m": 187
     },
     {
       "name": "大源太山",
@@ -2642,7 +2662,7 @@
       "azimuth": 329.44,
       "distance_km": 135.7,
       "angle_deg": 0.1945,
-      "prominence_m": 168
+      "prominence_m": 152
     },
     {
       "name": "平標山",
@@ -2652,7 +2672,7 @@
       "azimuth": 329.62,
       "distance_km": 138.5,
       "angle_deg": 0.2598,
-      "prominence_m": 233
+      "prominence_m": 245
     },
     {
       "name": "黒金山",
@@ -2662,7 +2682,7 @@
       "azimuth": 329.63,
       "distance_km": 135.2,
       "angle_deg": 0.1653,
-      "prominence_m": -6
+      "prominence_m": 8
     },
     {
       "name": "子持山",
@@ -2672,7 +2692,7 @@
       "azimuth": 329.96,
       "distance_km": 108.9,
       "angle_deg": 0.2314,
-      "prominence_m": 286
+      "prominence_m": 435
     },
     {
       "name": "前仙ノ倉山",
@@ -2682,7 +2702,7 @@
       "azimuth": 330.04,
       "distance_km": 137.6,
       "angle_deg": 0.2837,
-      "prominence_m": 217
+      "prominence_m": 204
     },
     {
       "name": "仙ノ倉山",
@@ -2692,7 +2712,7 @@
       "azimuth": 330.17,
       "distance_km": 137.6,
       "angle_deg": 0.2856,
-      "prominence_m": 354
+      "prominence_m": 359
     },
     {
       "name": "エビス大黒ノ頭",
@@ -2702,7 +2722,17 @@
       "azimuth": 330.43,
       "distance_km": 136.6,
       "angle_deg": 0.238,
-      "prominence_m": 322
+      "prominence_m": 486
+    },
+    {
+      "name": "十二社ノ峰",
+      "lat": 36.776606,
+      "lon": 138.883261,
+      "elev": 1399,
+      "azimuth": 330.64,
+      "distance_km": 131.8,
+      "angle_deg": 0.0725,
+      "prominence_m": 152
     },
     {
       "name": "小出俣山",
@@ -2712,7 +2742,27 @@
       "azimuth": 331.34,
       "distance_km": 133.5,
       "angle_deg": 0.2085,
-      "prominence_m": 253
+      "prominence_m": 307
+    },
+    {
+      "name": "大峰山",
+      "lat": 36.734121,
+      "lon": 138.933531,
+      "elev": 1254,
+      "azimuth": 331.35,
+      "distance_km": 125.5,
+      "angle_deg": 0.0607,
+      "prominence_m": 184
+    },
+    {
+      "name": "吾妻耶山",
+      "lat": 36.746415,
+      "lon": 138.927316,
+      "elev": 1341,
+      "azimuth": 331.43,
+      "distance_km": 126.9,
+      "angle_deg": 0.0879,
+      "prominence_m": 198
     },
     {
       "name": "万太郎山",
@@ -2732,7 +2782,7 @@
       "azimuth": 331.99,
       "distance_km": 131.7,
       "angle_deg": 0.1466,
-      "prominence_m": 93
+      "prominence_m": 362
     },
     {
       "name": "阿能川岳",
@@ -2742,7 +2792,7 @@
       "azimuth": 332.16,
       "distance_km": 132.4,
       "angle_deg": 0.1591,
-      "prominence_m": 122
+      "prominence_m": 343
     },
     {
       "name": "川棚ノ頭",
@@ -2752,7 +2802,7 @@
       "azimuth": 332.24,
       "distance_km": 134.7,
       "angle_deg": 0.2382,
-      "prominence_m": 251
+      "prominence_m": 231
     },
     {
       "name": "茂倉岳",
@@ -2762,7 +2812,7 @@
       "azimuth": 333.39,
       "distance_km": 137.4,
       "angle_deg": 0.2676,
-      "prominence_m": 102
+      "prominence_m": 106
     },
     {
       "name": "谷川岳 トマノ耳",
@@ -2772,7 +2822,7 @@
       "azimuth": 333.53,
       "distance_km": 135.4,
       "angle_deg": 0.281,
-      "prominence_m": 200
+      "prominence_m": 191
     },
     {
       "name": "谷川岳 オキノ耳",
@@ -2782,7 +2832,7 @@
       "azimuth": 333.59,
       "distance_km": 135.7,
       "angle_deg": 0.2843,
-      "prominence_m": 192
+      "prominence_m": 202
     },
     {
       "name": "一ノ倉岳",
@@ -2792,7 +2842,7 @@
       "azimuth": 333.6,
       "distance_km": 136.9,
       "angle_deg": 0.271,
-      "prominence_m": 143
+      "prominence_m": 139
     },
     {
       "name": "荒山",
@@ -2802,7 +2852,7 @@
       "azimuth": 335.53,
       "distance_km": 95.4,
       "angle_deg": 0.5424,
-      "prominence_m": 488
+      "prominence_m": 507
     },
     {
       "name": "鈴ヶ岳",
@@ -2812,7 +2862,7 @@
       "azimuth": 335.67,
       "distance_km": 98.8,
       "angle_deg": 0.4937,
-      "prominence_m": 26
+      "prominence_m": 29
     },
     {
       "name": "地蔵岳",
@@ -2822,7 +2872,7 @@
       "azimuth": 336.52,
       "distance_km": 96.5,
       "angle_deg": 0.5882,
-      "prominence_m": 264
+      "prominence_m": 269
     },
     {
       "name": "長七郎山",
@@ -2832,7 +2882,7 @@
       "azimuth": 336.91,
       "distance_km": 95.3,
       "angle_deg": 0.5491,
-      "prominence_m": 405
+      "prominence_m": 398
     },
     {
       "name": "駒ヶ岳",
@@ -2842,7 +2892,7 @@
       "azimuth": 337.61,
       "distance_km": 97.0,
       "angle_deg": 0.588,
-      "prominence_m": 463
+      "prominence_m": 447
     },
     {
       "name": "黒檜山",
@@ -2852,7 +2902,7 @@
       "azimuth": 337.79,
       "distance_km": 98.0,
       "angle_deg": 0.6588,
-      "prominence_m": 493
+      "prominence_m": 480
     },
     {
       "name": "獅子ヶ鼻山",
@@ -2862,7 +2912,7 @@
       "azimuth": 339.35,
       "distance_km": 125.0,
       "angle_deg": 0.3489,
-      "prominence_m": 53
+      "prominence_m": 63
     },
     {
       "name": "剣ヶ峰山",
@@ -2872,7 +2922,627 @@
       "azimuth": 339.64,
       "distance_km": 124.5,
       "angle_deg": 0.4212,
-      "prominence_m": 326
+      "prominence_m": 351
+    },
+    {
+      "name": "武尊山",
+      "lat": 36.805207,
+      "lon": 139.132592,
+      "elev": 2158,
+      "azimuth": 340.25,
+      "distance_km": 125.3,
+      "angle_deg": 0.4759,
+      "prominence_m": 322
+    },
+    {
+      "name": "剣ヶ峰",
+      "lat": 36.791979,
+      "lon": 139.144335,
+      "elev": 2083,
+      "azimuth": 340.47,
+      "distance_km": 123.5,
+      "angle_deg": 0.4615,
+      "prominence_m": 578
+    },
+    {
+      "name": "前武尊",
+      "lat": 36.789962,
+      "lon": 139.146279,
+      "elev": 2040,
+      "azimuth": 340.52,
+      "distance_km": 123.2,
+      "angle_deg": 0.4445,
+      "prominence_m": 503
+    },
+    {
+      "name": "栗生山",
+      "lat": 36.548452,
+      "lon": 139.271784,
+      "elev": 968,
+      "azimuth": 341.44,
+      "distance_km": 94.2,
+      "angle_deg": 0.1917,
+      "prominence_m": 338
+    },
+    {
+      "name": "笠ヶ岳",
+      "lat": 36.873347,
+      "lon": 139.153422,
+      "elev": 2057,
+      "azimuth": 342.14,
+      "distance_km": 131.8,
+      "angle_deg": 0.3585,
+      "prominence_m": 206
+    },
+    {
+      "name": "悪沢岳",
+      "lat": 36.88764,
+      "lon": 139.17113,
+      "elev": 2043,
+      "azimuth": 343.0,
+      "distance_km": 132.8,
+      "angle_deg": 0.3416,
+      "prominence_m": 109
+    },
+    {
+      "name": "小至仏山",
+      "lat": 36.895953,
+      "lon": 139.171633,
+      "elev": 2162,
+      "azimuth": 343.13,
+      "distance_km": 133.7,
+      "angle_deg": 0.3836,
+      "prominence_m": 212
+    },
+    {
+      "name": "至仏山",
+      "lat": 36.903451,
+      "lon": 139.173209,
+      "elev": 2228,
+      "azimuth": 343.29,
+      "distance_km": 134.4,
+      "angle_deg": 0.4037,
+      "prominence_m": 203
+    },
+    {
+      "name": "西山",
+      "lat": 36.841305,
+      "lon": 139.198201,
+      "elev": 1898,
+      "azimuth": 343.35,
+      "distance_km": 127.2,
+      "angle_deg": 0.3365,
+      "prominence_m": 37
+    },
+    {
+      "name": "鳴神山",
+      "lat": 36.490027,
+      "lon": 139.361896,
+      "elev": 980,
+      "azimuth": 345.16,
+      "distance_km": 85.7,
+      "angle_deg": 0.2887,
+      "prominence_m": 350
+    },
+    {
+      "name": "大窪(大久保)",
+      "lat": 36.436705,
+      "lon": 139.38646,
+      "elev": 629,
+      "azimuth": 345.59,
+      "distance_km": 79.4,
+      "angle_deg": 0.1096,
+      "prominence_m": 106
+    },
+    {
+      "name": "前仙人ヶ岳",
+      "lat": 36.436797,
+      "lon": 139.388425,
+      "elev": 647,
+      "azimuth": 345.72,
+      "distance_km": 79.4,
+      "angle_deg": 0.123,
+      "prominence_m": 125
+    },
+    {
+      "name": "前袈裟丸山",
+      "lat": 36.627668,
+      "lon": 139.329386,
+      "elev": 1878,
+      "azimuth": 345.81,
+      "distance_km": 101.2,
+      "angle_deg": 0.6409,
+      "prominence_m": 369
+    },
+    {
+      "name": "後袈裟丸山",
+      "lat": 36.633451,
+      "lon": 139.32803,
+      "elev": 1908,
+      "azimuth": 345.83,
+      "distance_km": 101.9,
+      "angle_deg": 0.6486,
+      "prominence_m": 355
+    },
+    {
+      "name": "袈裟丸山",
+      "lat": 36.638084,
+      "lon": 139.328696,
+      "elev": 1961,
+      "azimuth": 345.93,
+      "distance_km": 102.3,
+      "angle_deg": 0.6715,
+      "prominence_m": 181
+    },
+    {
+      "name": "中仙人ヶ岳",
+      "lat": 36.435117,
+      "lon": 139.393554,
+      "elev": 620,
+      "azimuth": 346.01,
+      "distance_km": 79.1,
+      "angle_deg": 0.1062,
+      "prominence_m": 106
+    },
+    {
+      "name": "仙人ヶ岳",
+      "lat": 36.436694,
+      "lon": 139.40084,
+      "elev": 663,
+      "azimuth": 346.5,
+      "distance_km": 79.1,
+      "angle_deg": 0.1372,
+      "prominence_m": 152
+    },
+    {
+      "name": "小丸山",
+      "lat": 36.625793,
+      "lon": 139.34571,
+      "elev": 1676,
+      "azimuth": 346.58,
+      "distance_km": 100.6,
+      "angle_deg": 0.5338,
+      "prominence_m": 111
+    },
+    {
+      "name": "鋸山",
+      "lat": 36.678533,
+      "lon": 139.339537,
+      "elev": 1998,
+      "azimuth": 347.03,
+      "distance_km": 106.5,
+      "angle_deg": 0.6336,
+      "prominence_m": 295
+    },
+    {
+      "name": "皇海山",
+      "lat": 36.689867,
+      "lon": 139.336985,
+      "elev": 2144,
+      "azimuth": 347.07,
+      "distance_km": 107.7,
+      "angle_deg": 0.6936,
+      "prominence_m": 242
+    },
+    {
+      "name": "熊野岳",
+      "lat": 36.67784,
+      "lon": 139.34082,
+      "elev": 1982,
+      "azimuth": 347.08,
+      "distance_km": 106.4,
+      "angle_deg": 0.6264,
+      "prominence_m": 298
+    },
+    {
+      "name": "二小山",
+      "lat": 36.613737,
+      "lon": 139.362133,
+      "elev": 1556,
+      "azimuth": 347.23,
+      "distance_km": 99.0,
+      "angle_deg": 0.4865,
+      "prominence_m": 371
+    },
+    {
+      "name": "白山",
+      "lat": 36.678692,
+      "lon": 139.344081,
+      "elev": 1922,
+      "azimuth": 347.25,
+      "distance_km": 106.4,
+      "angle_deg": 0.5937,
+      "prominence_m": 200
+    },
+    {
+      "name": "笠ヶ岳",
+      "lat": 36.773668,
+      "lon": 139.332391,
+      "elev": 2246,
+      "azimuth": 347.9,
+      "distance_km": 116.9,
+      "angle_deg": 0.6206,
+      "prominence_m": 104
+    },
+    {
+      "name": "庚申山",
+      "lat": 36.673104,
+      "lon": 139.361262,
+      "elev": 1892,
+      "azimuth": 347.99,
+      "distance_km": 105.5,
+      "angle_deg": 0.5901,
+      "prominence_m": 242
+    },
+    {
+      "name": "小法師岳",
+      "lat": 36.648043,
+      "lon": 139.368099,
+      "elev": 1593,
+      "azimuth": 347.99,
+      "distance_km": 102.6,
+      "angle_deg": 0.4622,
+      "prominence_m": 223
+    },
+    {
+      "name": "錫ヶ岳",
+      "lat": 36.773663,
+      "lon": 139.353039,
+      "elev": 2388,
+      "azimuth": 348.79,
+      "distance_km": 116.5,
+      "angle_deg": 0.6954,
+      "prominence_m": 330
+    },
+    {
+      "name": "三俣山",
+      "lat": 36.72465,
+      "lon": 139.366863,
+      "elev": 1980,
+      "azimuth": 348.86,
+      "distance_km": 111.0,
+      "angle_deg": 0.5645,
+      "prominence_m": 65
+    },
+    {
+      "name": "三境山",
+      "lat": 36.539203,
+      "lon": 139.415496,
+      "elev": 1088,
+      "azimuth": 349.02,
+      "distance_km": 89.9,
+      "angle_deg": 0.3118,
+      "prominence_m": 243
+    },
+    {
+      "name": "日光白根山",
+      "lat": 36.798614,
+      "lon": 139.375922,
+      "elev": 2578,
+      "azimuth": 350.02,
+      "distance_km": 118.9,
+      "angle_deg": 0.7551,
+      "prominence_m": 264
+    },
+    {
+      "name": "シゲト山",
+      "lat": 36.721644,
+      "lon": 139.393126,
+      "elev": 1835,
+      "azimuth": 350.02,
+      "distance_km": 110.2,
+      "angle_deg": 0.4988,
+      "prominence_m": 160
+    },
+    {
+      "name": "大萱山",
+      "lat": 36.603523,
+      "lon": 139.421791,
+      "elev": 1154,
+      "azimuth": 350.16,
+      "distance_km": 96.8,
+      "angle_deg": 0.2766,
+      "prominence_m": 4
+    },
+    {
+      "name": "五色山",
+      "lat": 36.804922,
+      "lon": 139.388554,
+      "elev": 2379,
+      "azimuth": 350.61,
+      "distance_km": 119.4,
+      "angle_deg": 0.6525,
+      "prominence_m": 132
+    },
+    {
+      "name": "太平山",
+      "lat": 36.714565,
+      "lon": 139.408105,
+      "elev": 1960,
+      "azimuth": 350.64,
+      "distance_km": 109.2,
+      "angle_deg": 0.5768,
+      "prominence_m": 460
+    },
+    {
+      "name": "前白根山",
+      "lat": 36.799366,
+      "lon": 139.391629,
+      "elev": 2373,
+      "azimuth": 350.69,
+      "distance_km": 118.7,
+      "angle_deg": 0.6584,
+      "prominence_m": 179
+    },
+    {
+      "name": "黒檜岳",
+      "lat": 36.725476,
+      "lon": 139.410057,
+      "elev": 1976,
+      "azimuth": 350.84,
+      "distance_km": 110.4,
+      "angle_deg": 0.57,
+      "prominence_m": 196
+    },
+    {
+      "name": "丸岩岳",
+      "lat": 36.53027,
+      "lon": 139.454639,
+      "elev": 1127,
+      "azimuth": 351.12,
+      "distance_km": 88.3,
+      "angle_deg": 0.3552,
+      "prominence_m": 319
+    },
+    {
+      "name": "根本山",
+      "lat": 36.549705,
+      "lon": 139.451083,
+      "elev": 1199,
+      "azimuth": 351.14,
+      "distance_km": 90.5,
+      "angle_deg": 0.3754,
+      "prominence_m": 37
+    },
+    {
+      "name": "外山",
+      "lat": 36.795823,
+      "lon": 139.406644,
+      "elev": 2204,
+      "azimuth": 351.3,
+      "distance_km": 118.1,
+      "angle_deg": 0.5844,
+      "prominence_m": 122
+    },
+    {
+      "name": "温泉ヶ岳",
+      "lat": 36.824581,
+      "lon": 139.403806,
+      "elev": 2333,
+      "azimuth": 351.41,
+      "distance_km": 121.3,
+      "angle_deg": 0.6053,
+      "prominence_m": 168
+    },
+    {
+      "name": "熊鷹山",
+      "lat": 36.542414,
+      "lon": 139.462205,
+      "elev": 1169,
+      "azimuth": 351.69,
+      "distance_km": 89.6,
+      "angle_deg": 0.3674,
+      "prominence_m": 232
+    },
+    {
+      "name": "十二山",
+      "lat": 36.553013,
+      "lon": 139.460777,
+      "elev": 1143,
+      "azimuth": 351.72,
+      "distance_km": 90.8,
+      "angle_deg": 0.3372,
+      "prominence_m": 68
+    },
+    {
+      "name": "社山",
+      "lat": 36.719672,
+      "lon": 139.444775,
+      "elev": 1827,
+      "azimuth": 352.39,
+      "distance_km": 109.3,
+      "angle_deg": 0.5062,
+      "prominence_m": 358
+    },
+    {
+      "name": "宝生山",
+      "lat": 36.56502,
+      "lon": 139.472274,
+      "elev": 1154,
+      "azimuth": 352.47,
+      "distance_km": 91.9,
+      "angle_deg": 0.3308,
+      "prominence_m": 280
+    },
+    {
+      "name": "氷室山",
+      "lat": 36.569663,
+      "lon": 139.474062,
+      "elev": 1123,
+      "azimuth": 352.61,
+      "distance_km": 92.4,
+      "angle_deg": 0.3058,
+      "prominence_m": 178
+    },
+    {
+      "name": "半月山",
+      "lat": 36.710746,
+      "lon": 139.475847,
+      "elev": 1753,
+      "azimuth": 353.78,
+      "distance_km": 107.9,
+      "angle_deg": 0.4835,
+      "prominence_m": 273
+    },
+    {
+      "name": "男体山",
+      "lat": 36.765146,
+      "lon": 139.490875,
+      "elev": 2484,
+      "azimuth": 354.78,
+      "distance_km": 113.8,
+      "angle_deg": 0.7819,
+      "prominence_m": 704
+    },
+    {
+      "name": "方塞山",
+      "lat": 36.63135,
+      "lon": 139.508412,
+      "elev": 1388,
+      "azimuth": 354.89,
+      "distance_km": 98.9,
+      "angle_deg": 0.3904,
+      "prominence_m": 67
+    },
+    {
+      "name": "尾出山",
+      "lat": 36.555256,
+      "lon": 139.520105,
+      "elev": 933,
+      "azimuth": 355.07,
+      "distance_km": 90.4,
+      "angle_deg": 0.2084,
+      "prominence_m": 191
+    },
+    {
+      "name": "横根山",
+      "lat": 36.619819,
+      "lon": 139.522318,
+      "elev": 1373,
+      "azimuth": 355.55,
+      "distance_km": 97.5,
+      "angle_deg": 0.398,
+      "prominence_m": 298
+    },
+    {
+      "name": "大真名子山",
+      "lat": 36.795287,
+      "lon": 139.507096,
+      "elev": 2376,
+      "azimuth": 355.64,
+      "distance_km": 117.0,
+      "angle_deg": 0.6825,
+      "prominence_m": 554
+    },
+    {
+      "name": "小真名子山",
+      "lat": 36.807267,
+      "lon": 139.510855,
+      "elev": 2323,
+      "azimuth": 355.85,
+      "distance_km": 118.3,
+      "angle_deg": 0.6395,
+      "prominence_m": 160
+    },
+    {
+      "name": "帝釈山",
+      "lat": 36.812575,
+      "lon": 139.528899,
+      "elev": 2455,
+      "azimuth": 356.64,
+      "distance_km": 118.8,
+      "angle_deg": 0.6967,
+      "prominence_m": 604
+    },
+    {
+      "name": "丹勢山",
+      "lat": 36.749486,
+      "lon": 139.537286,
+      "elev": 1398,
+      "azimuth": 356.82,
+      "distance_km": 111.8,
+      "angle_deg": 0.2555,
+      "prominence_m": -1
+    },
+    {
+      "name": "女峰山",
+      "lat": 36.811443,
+      "lon": 139.536479,
+      "elev": 2483,
+      "azimuth": 356.97,
+      "distance_km": 118.6,
+      "angle_deg": 0.7125,
+      "prominence_m": 487
+    },
+    {
+      "name": "黒岩",
+      "lat": 36.798416,
+      "lon": 139.551518,
+      "elev": 1913,
+      "azimuth": 357.58,
+      "distance_km": 117.1,
+      "angle_deg": 0.4548,
+      "prominence_m": 456
+    },
+    {
+      "name": "赤薙山",
+      "lat": 36.809199,
+      "lon": 139.569191,
+      "elev": 2011,
+      "azimuth": 358.37,
+      "distance_km": 118.3,
+      "angle_deg": 0.489,
+      "prominence_m": 620
+    },
+    {
+      "name": "石裂山",
+      "lat": 36.598049,
+      "lon": 139.580503,
+      "elev": 879,
+      "azimuth": 358.58,
+      "distance_km": 94.8,
+      "angle_deg": 0.1321,
+      "prominence_m": 163
+    },
+    {
+      "name": "丸山",
+      "lat": 36.810885,
+      "lon": 139.583295,
+      "elev": 1689,
+      "azimuth": 358.98,
+      "distance_km": 118.4,
+      "angle_deg": 0.3313,
+      "prominence_m": 393
+    },
+    {
+      "name": "鳴虫山",
+      "lat": 36.730418,
+      "lon": 139.596342,
+      "elev": 1104,
+      "azimuth": 359.51,
+      "distance_km": 109.5,
+      "angle_deg": 0.1249,
+      "prominence_m": 195
+    },
+    {
+      "name": "明神ヶ岳",
+      "lat": 36.929395,
+      "lon": 139.600036,
+      "elev": 1595,
+      "azimuth": 359.74,
+      "distance_km": 131.6,
+      "angle_deg": 0.1597,
+      "prominence_m": 85
+    },
+    {
+      "name": "馬老山",
+      "lat": 36.881492,
+      "lon": 139.603368,
+      "elev": 1337,
+      "azimuth": 359.86,
+      "distance_km": 126.2,
+      "angle_deg": 0.0918,
+      "prominence_m": 3
     }
   ]
 }

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'yamanoha-nc-v1';
+const CACHE_NAME = 'yamanoha-nc-v2';
 const ASSETS = [
   './',
   './index.html',

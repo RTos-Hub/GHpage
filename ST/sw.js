@@ -1,4 +1,4 @@
-const CACHE_NAME = 'yamanoha-st-v2';
+const CACHE_NAME = 'yamanoha-st-v3';
 const ASSETS = [
   './',
   './index.html',
