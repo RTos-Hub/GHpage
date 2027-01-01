@@ -123,8 +123,9 @@
       background: var(--ui-bg);
       border-bottom: 1px solid rgba(170,204,238,0.3);
       display: flex;
-      align-items: baseline;
+      align-items: center;
       gap: 14px;
+      min-width: 0;
       user-select: none;
       -webkit-user-select: none;
       -webkit-touch-callout: none;
@@ -132,16 +133,75 @@
     }
 
     #header h1 {
+      flex-shrink: 0;
       font-size: 1.0rem;
       letter-spacing: 0.12em;
       color: var(--ui-accent);
       font-weight: 400;
     }
 
+    /* 視点リストボックス: ほかの視点を選ぶと統合版（GHpage）のその視点へ移動する。
+       統合版はこのページの #header を隠して自前のリストボックスを出すので、
+       必ず #header の中に置くこと（統合版の中で二重に出さないため）。
+       見た目は統合版のリストボックスにそろえる */
+    .view-picker {
+      position: relative;
+      flex: 0 1 auto;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+    }
+    #view-select {
+      appearance: none;
+      -webkit-appearance: none;
+      min-width: 0;
+      max-width: 100%;
+      background: rgba(10, 30, 65, 0.92);
+      color: var(--ui-accent);
+      font-family: inherit;
+      font-size: 0.80rem;
+      letter-spacing: 0.04em;
+      border: 1px solid rgba(170,204,238,0.4);
+      border-radius: 3px;
+      padding: 2px 22px 2px 8px;
+      text-overflow: ellipsis;
+      cursor: pointer;
+    }
+    #view-select:hover,
+    #view-select:focus-visible {
+      border-color: var(--ui-accent);
+      outline: none;
+    }
+    #view-select option {
+      background: #0d1e38;
+      color: #c8e0f4;
+    }
+    .view-picker::after {
+      content: "▾";
+      position: absolute;
+      right: 7px;
+      font-size: 0.75rem;
+      color: var(--ui-accent);
+      pointer-events: none;
+    }
+
+    /* 視点の座標・標高。幅が足りない場合は右端を「…」で省略する
+       （リストボックスより先に縮める） */
     #header .subtitle {
+      flex: 0 1000 auto;
+      min-width: 0;
       font-size: 0.70rem;
       color: #8a9aaa;
       letter-spacing: 0.03em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* スマートフォンの縦向き: 座標は入らないので隠し、リストボックスに幅を回す */
+    @media (max-width: 500px) {
+      #header { gap: 8px; padding: 4px 8px; }
+      #header .subtitle { display: none; }
     }
 
     /* ── ツールバー ─────────────────────────── */
@@ -565,7 +625,15 @@
 
   <div id="header">
     <h1>山の端</h1>
-    <span class="subtitle">東京スカイツリー展望デッキ（35.710°N 139.811°E、標高351.9m）から見た西方の稜線</span>
+    <div class="view-picker">
+      <select id="view-select" aria-label="視点を変える" title="視点を変える" autocomplete="off">
+        <option value="SJ">東京北部の地上</option>
+        <option value="NC">練馬区役所展望ロビー</option>
+        <option value="TC">東京都庁展望室</option>
+        <option value="ST" selected>東京スカイツリー展望デッキ</option>
+      </select>
+    </div>
+    <span class="subtitle">（35.710°N 139.811°E、標高351.9m）から見た西方の稜線</span>
     <button id="usage-btn">使い方</button>
     <button id="fullscreen-btn" hidden>全画面</button>
   </div>
@@ -1775,6 +1843,24 @@ init();
   });
   document.addEventListener("fullscreenchange", updateFullscreenBtn);
   document.addEventListener("webkitfullscreenchange", updateFullscreenBtn);
+}
+
+// ═══════════════════════════════════════════════
+// 視点の切り替え（統合版へ移動）
+// ═══════════════════════════════════════════════
+// このページは東京スカイツリー専用なので、ほかの視点が選ばれたら
+// 4つの視点を切り替えられる統合版を、その視点を指定して開く
+{
+  const THIS_VIEW = "ST";
+  const INTEGRATED_URL = "https://rtos-hub.github.io/GHpage/";
+  const viewSelect = document.getElementById("view-select");
+  viewSelect.addEventListener("change", () => {
+    if (viewSelect.value !== THIS_VIEW) {
+      location.href = INTEGRATED_URL + "?v=" + viewSelect.value;
+    }
+  });
+  // 「戻る」で戻ってきたとき、選んだ視点名が残らないよう元に戻す
+  window.addEventListener("pageshow", () => { viewSelect.value = THIS_VIEW; });
 }
 
 if ('serviceWorker' in navigator) {
